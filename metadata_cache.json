@@ -16949,5 +16949,665 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Neo Cab": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/e4c/e4cd2f4caa2b19de240476a741e2dcf8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/neocab"
+  },
+  "Skábma - Snowfall": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/2aa/2aa21f887e27217c3faaeb4845e66184.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/skabma-snowfall"
+  },
+  "arcade games collection-The strangest game in the world- DLC 10": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hogwarts Legacy: Dark Arts Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Neo Cab Original Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Shiny": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/d5b/d5baf52334fa2cab2fb31c9fb1edc866.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/shiny"
+  },
+  "arcade games collection-The strangest game in the world 8": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Fell Seal: Arbiter's Mark": {
+    "genres": [
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/c9b/c9b52b5b94a9fb39ced60f64856340dd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/fell-seal-arbiters-mark"
+  },
+  "Neo Cab Deluxe Bundle": {
+    "genres": [],
+    "release_year": 2019,
+    "image_url": null,
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/neo-cab-deluxe-bundle"
+  },
+  "Shift Quantum": {
+    "genres": [
+      "Indie"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/593/5931456bf3f1d9d34e77bc2117071781.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/shift-quantum"
+  },
+  "arcade games collection-New games 9": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "World of Warships — Texas": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty Classic Collection": {
+    "genres": [],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/57a/57add4b81f79a09defdfc5ab8c9f6863.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kings-bounty-classic-collection"
+  },
+  "ScourgeBringer": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/e14/e140f042238c52917ed09d1f58581f78.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/scourgebringer"
+  },
+  "MAY 2024 SALE 90% 6": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Shadow Man Remastered": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/118/118febc46aaedb9a2a8179d7258e1556.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/shadow-man-remastered"
+  },
+  "Shadow of the Tomb Raider - Definitive Edition": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/63e/63e1419ccc655614bab6469b357023a6.jpeg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/shadow-of-the-tomb-raider-definitive-edition"
+  },
+  "RUN: The world in-between": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/ece/ece121f907daa58abebfdf53b09c74d6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/run-the-world-in-between"
+  },
+  "MAY 2024 SALE 90% 5": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Realpolitiks II Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Rise of the Tomb Raider™ 20 Year Celebration": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Ruggnar": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/368/368164a9715a1cc9cd0356d4775a9f0b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/ruggnar"
+  },
+  "3D PUZZLE - Hospital 1": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/9d4/9d43c82c978da3f84215b935f5c94f84.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/3d-puzzle-hospital-1"
+  },
+  "Realpolitiks II": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Sinking City Remastered": {
+    "genres": [],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/b88/b885cadc6c33d4986cfac1d9cd2a29b7.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-sinking-city-remastered"
+  },
+  "Rugby 22": {
+    "genres": [
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/72d/72d62edade87a4a3a07fd8affbcda629.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rugby-22"
+  },
+  "3D PUZZLE - Pirates": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b39/b390602602274a3014a36230d3703c99.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/3d-puzzle-pirates"
+  },
+  "Darksiders Genesis": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/777/777060c7cc63029dc4d5f5c562d07b4c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/darksiders-genesis"
+  },
+  "LEGO® Movies Game Bundle": {
+    "genres": [],
+    "release_year": null,
+    "image_url": null,
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lego-movies-game-bundle"
+  },
+  "RIOT- Civil Unrest": {
+    "genres": [
+      "Action",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/fa1/fa18ee68509b515539fee6e521b36bf1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/riot-civil-unrest"
+  },
+  "Hidden Old House Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b37/b379dead4f02ddd0f0952d80ae441290.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-old-house-top-down-3d"
+  },
+  "Darksiders Genesis - Digital Extras": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "LEGO Movie Videogame Bundle": {
+    "genres": [],
+    "release_year": 2020,
+    "image_url": null,
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lego-movie-videogame-bundle"
+  },
+  "Revita Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "No Rest for the Players. Many games bundle 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Deep Sky Derelicts - New Prospects": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lysfanga : The Time Shift Warrior + OST": {
+    "genres": [],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/d2c/d2cc84b36d4e3bf4de5693ea3bcf1a00.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lysfanga-the-time-shift-warrior-ost"
+  },
+  "Revita": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Platformer",
+      "RPG"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/532/532e98b7e313a038efee09bacb490876.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/revita"
+  },
+  "April Sale 2024 NEW 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Deep Sky Derelicts": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/e13/e130271b48831145b1e073adc8f0d4b4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/deep-sky-derelicts"
+  },
+  "Under The Waves + OST": {
+    "genres": [],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/06a/06ac7e24b6d2b3fdd759fbcfc18107a3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/under-the-waves-ost"
+  },
+  "Reverie Knights Tactics": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/39d/39d46bd46aac4fc4e96a81ae3e8f59d9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/reverie-knights-tactics"
+  },
+  "March 2024 6 Games": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Deep Sky Derelictcs: Definitive Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dustborn + Original Sound Track": {
+    "genres": [],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/ab2/ab2506f73f179e81efc2997556c201a6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dustborn-original-sound-track"
+  },
+  "RENOIR": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/672/672c386f9cc8c463e3c0cd727dba899e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/renoir"
+  },
+  "March 2024 Sale 95% 3": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Deep Sky Derelicts - Station Life": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Stellar Interface": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/d1b/d1be78d4f0d93673cc6a2b383a79122c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/stellar-interface"
+  },
+  "Re-Legion Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "March 2024 Sale 90% 2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Terrain of Magical Expertise": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/9dc/9dc4c8cc23cac7df60067642bd515c2b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/terrain-of-magical-expertise"
+  },
+  "Time for Adventure Bundle": {
+    "genres": [],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/c49/c492a1a3a623d1199eecd5cad207bb35.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/time-for-adventure-bundle"
+  },
+  "Re-Legion": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/24e/24e029c7aab4f90ba8ed31e15c387f22.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/re-legion"
+  },
+  "March 2024 77": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Centipede: Recharged": {
+    "genres": [
+      "Action",
+      "Arcade"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/aa8/aa87e7a599b36c12814b50c0ad59c39b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/centipede-recharged"
+  },
+  "MeteoHeroes": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/42b/42b420e92c4b714ded35c44a08f9556b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/meteoheroes"
+  },
+  "Red Wings: Aces of the Sky": {
+    "genres": [
+      "Action",
+      "Simulation"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/0e9/0e95f917ad24e936322977586466ed84.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/red-wings-aces-of-the-sky"
+  },
+  "March 2024 New Top-Down 1": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Black Widow: Recharged": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/64c/64cc76f081ea1ab078a0e33793d9490e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/black-widow-recharged"
+  },
+  "Scars Above - Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Punhos de Repúdio - Completão": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "1 APRIL 2024 SALE 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Asteroids: Recharged": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Saviorless": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/c33/c3364db332890cac328b0787e52f3fd8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/saviorless"
+  },
+  "Punhos de Repúdio": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "March 2024 MIX 1 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Frozenheim Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Pegasus Expedition - Grand Admiral Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Save from Bobr Curve": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/560/5606bebf2c3a22c3642053fe067b4123.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/save-from-bobr-curve"
+  },
+  "Breakout: Recharged": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Pestersim": {
+    "genres": [],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/727/727949b118276b31bedd6c5e6d97c123.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/pestersim"
+  },
+  "The Pegasus Expedition": {
+    "genres": [
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/1e6/1e6aa95f9749b8c9183a25e103dd8b09.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-pegasus-expedition"
+  },
+  "Climb Challenge - Find Items 5": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/c42/c426e3581b7d4040dcfcb54d34677d15.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/climb-challenge-find-items-5"
+  },
+  "King's Bounty: The Legend": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2008,
+    "image_url": "https://media.rawg.io/media/games/1aa/1aa082df2dbde6940e9ccbee4aac0feb.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kings-bounty-the-legend"
+  },
+  "Flight of the Intruder": {
+    "genres": [
+      "Simulation"
+    ],
+    "release_year": 1989,
+    "image_url": "https://media.rawg.io/media/screenshots/5fe/5fe9f748cb0336ce23eced9d4d732304.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/flight-of-the-intruder"
+  },
+  "Order of War": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2009,
+    "image_url": "https://media.rawg.io/media/games/5e3/5e3e7f513ca7b9ac47aea37e5be17e5f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/order-of-war"
+  },
+  "Save and Survive": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b8e/b8e46596c85d1464666a0b64da3d4f18.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/save-and-survive"
+  },
+  "King's Bounty: Armored Princess": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2009,
+    "image_url": "https://media.rawg.io/media/games/c7b/c7b096cd3105533133e3ae6ed3a9214d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kings-bounty-armored-princess"
+  },
+  "Yes, Your Grace": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/8f2/8f2cf5f18de195a2347116cdedceec9b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/yes-your-grace"
   }
 }
