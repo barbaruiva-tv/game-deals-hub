@@ -18235,5 +18235,639 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Vampire: The Masquerade - Coteries of New York Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Letters - a written adventure - Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Zodiac - Hellish Memory Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Countrytale 2010": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Uprising: Join or Die": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Letters - a written adventure": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/392/39293addecced043677964e4925f6856.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/letters-a-written-adventure"
+  },
+  "Zodiac - Hellish Memory": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/bcf/bcf7f2a8140eb2501bdf37e3df9cac07.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/zodiac-hellish-memory"
+  },
+  "Kapital: Sparks of Revolution": {
+    "genres": [
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/5c8/5c8c50981b0a17bc6a606879f31f97e3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kapital-sparks-of-revolution"
+  },
+  "Uprising 2: Lead and Destroy": {
+    "genres": [
+      "Action",
+      "Strategy"
+    ],
+    "release_year": 1998,
+    "image_url": "https://media.rawg.io/media/screenshots/ef2/ef2125c8c05a9eb4e703747b2759d0fd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/uprising-2-lead-and-destroy"
+  },
+  "LEGO Harry Potter: Years 5-7": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2011,
+    "image_url": "https://media.rawg.io/media/games/6ad/6ad0779bd730077eb28aa3a50394ed5c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lego-harry-potter-years-5-7"
+  },
+  "Upside Down": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "One More Island": {
+    "genres": [
+      "Action",
+      "Simulation"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/d8a/d8ad5cf64cc578a21f0650eef309b009.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/one-more-island"
+  },
+  "The Uncertain: Light At The End": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Puzzle"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/be7/be716deeb543938fbb8cb672856e14a9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-uncertain"
+  },
+  "LA Cops": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/85c/85c13f1379281ea805b8e02def112015.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/la-cops"
+  },
+  "Unreal and Unity": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Company of Crime": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/019/0195dc9ed0d6ab42ae68ca316875d0aa.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/company-of-crime"
+  },
+  "Train Valley": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/a86/a8614f4b380f92de8d77145f1e91ca98.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/train-valley"
+  },
+  "King's Bounty: Warriors of the North Valhalla Edition Upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "UFO": {
+    "genres": [
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/00b/00b80eb1845f71333d5a78d78481118b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/ufo-4"
+  },
+  "Through the Woods: Collector's Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Trailblazers": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Racing",
+      "Sports"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/79e/79e5a9a599fb448e121b89021fd88fe0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/trailblazers"
+  },
+  "King's Bounty Warriors of the North Valhalla Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Two Worlds": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/games/d2d/d2d2cf12c4d2e1b558b3827ae73d986f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/two-worlds"
+  },
+  "Conglomerate 451": {
+    "genres": [
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/5bc/5bc733ada0ecb9c0dc0cf2808f2eb2cc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/conglomerate-451"
+  },
+  "Tomb Raider Game of the Year Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty: Warriors of the North - Ice and Fire": {
+    "genres": [
+      "RPG"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/games/8a3/8a3369e3a4531a42eeb0a1f1a8544e25.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kings-bounty-warriors-of-the-north-ice-and-fire"
+  },
+  "Two new Worlds November 2023 and Other 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty: Dark Side": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/games/be2/be2217d6f6e315a2121771b3cc91288e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kings-bounty-dark-side"
+  },
+  "Titan Souls: Digital Special Edition Upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty: Warriors of the North - The Complete Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Two new Worlds November 2023": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty: Dark Side - Premium Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tiny Thor": {
+    "genres": [
+      "Action",
+      "Arcade",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/screenshots/d79/d79ed4a8012a9ade6107eadf305b3d05.jpeg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tiny-thor"
+  },
+  "King's Bounty : Ultimate Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "T T 2022": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty Crossworlds": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2010,
+    "image_url": "https://media.rawg.io/media/games/639/6397bb4efeaef93416b35e905a3a18c1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kings-bounty-crossworlds"
+  },
+  "Time Loader": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Platformer",
+      "Puzzle",
+      "Racing",
+      "Simulation"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/da8/da86a74c94d6516f31dcec888c14488f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/time-loader"
+  },
+  "King's Bounty Platinum Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Try unusual combinations 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty: Warriors of the North Complete ED": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Through the Woods: Collector's Edition Upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Casual2d - Truck Truck": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty: Warriors of the North CE upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Usal - Toy War - Cannon": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Endling - Extinction is Forever": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/367/36771189d7994afa1952276cd5e13ad0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/endling"
+  },
+  "This War of Mine: Complete Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty: Collector's Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Top sale 1": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Project Highrise": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/ca7/ca7b282870202c389f037ecf1ace1b86.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/project-highrise"
+  },
+  "THIEF: Master Thief Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Top-down and New Puzzles": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Space Rangers HD: A War Apart": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/screenshots/668/668f9447327be622f82dc90ef9d24ac8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/space-rangers-hd-a-war-apart"
+  },
+  "The Technomancer": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/09f/09feb25e1eb499ea90c2a48aae7dce4d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-technomancer"
+  },
+  "Jotun: Valhalla Edition": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/games/032/0329db96e252aa41e672da2ba16f914c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/jotun"
+  },
+  "Hidden Two Temple with traps": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gift of Parthax": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/401/401f61aec8c667b82f65d849cc7275b9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/gift-of-parthax"
+  },
+  "The Talos Principle Gold Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Inua - A Story in Ice and Time": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Puzzle"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/82d/82dfe2776a454b05894c154713f6cd2d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/inua-a-story-in-ice-and-time"
+  },
+  "Tanks Logic": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/156/156c36ff6f060c34961022b4db75df0d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tanks-logic"
+  },
+  "Atari Mania": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/8a1/8a1a96b5a67794664bd520c6636863d8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/atari-mania"
+  },
+  "System Shock Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Injustice: Gods Among Us - Ultimate Edition": {
+    "genres": [
+      "Action",
+      "Arcade",
+      "Fighting"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/games/234/23410661770ae13eac11066980834367.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/injustice-gods-among-us-ultimate-edition"
+  },
+  "Tanks Battle": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/75e/75eb32644b4602cf41ad384b0728e91f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tanks-battle-2"
+  },
+  "Gotham Knights: Visionary Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Syberia: The World Before Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "11-11 Memories Retold": {
+    "genres": [
+      "Adventure",
+      "Casual"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/411/4113ab8e04810de3243b512e3eed32cb.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/11-11-memories-retold"
+  },
+  "Tanks and Hiddens and Puzzles": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Doomed Lands": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/af4/af417974a212bd49f6d37c377a118cca.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/doomed-lands"
+  },
+  "Syberia: The World Before - Deluxe Edition Upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Chef Life: A Restaurant Simulator - AL FORNO EDITION": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "TANKS": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "City of Beats": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/dda/dda5b158208f5b6538f0b425b22633d8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/city-of-beats"
+  },
+  "Syberia: The World Before": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/067/067df4bb30f618958ffc58ad8e3b0a38.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/syberia-the-world-before"
+  },
+  "Hotline Miami 2: Wrong Number": {
+    "genres": [
+      "Action",
+      "Arcade",
+      "Indie",
+      "Shooter"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/games/003/0031c0067559d41df19cf98ad87e02aa.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hotline-miami-2-wrong-number"
+  },
+  "Usal - The Tactics of War": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hello Goodboy": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/08e/08eba3f89abd9b2f07d9734058d7cba0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hello-goodboy"
+  },
+  "Summer & Winter: Olympic Challenge": {
+    "genres": [],
+    "release_year": 1996,
+    "image_url": "https://media.rawg.io/media/screenshots/120/1207bc4c040843fa48e6d6fe3c0ba795.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/summer-winter-olympic-challenge"
+  },
+  "Homeworld Remastered Collection": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/8fa/8fa13bde20f4a6737145462ec3d0565e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/homeworld-remastered-collection"
+  },
+  "Super Switch": {
+    "genres": [
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/f8c/f8cdf64d15dfa1b195f532213aac26ba.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/super-switch"
+  },
+  "Shame Legacy": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/679/679a3d0e1cf250afe17153697ccb5602.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/shame-legacy"
   }
 }
