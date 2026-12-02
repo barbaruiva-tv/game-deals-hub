@@ -19451,5 +19451,601 @@
     "image_url": "https://media.rawg.io/media/screenshots/cc4/cc4bb179065c693c65621f93655ec641.jpg",
     "status": "matched",
     "rawg_url": "https://rawg.io/games/family-man"
+  },
+  "Runaway: A Road Adventure": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2001,
+    "image_url": "https://media.rawg.io/media/screenshots/794/7940e3fec37400fd87fc2d5b92360bd4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/runaway-a-road-adventure"
+  },
+  "The Dungeon Of Naheulbeuk: The Amulet Of Chaos - Season Pass": {
+    "genres": [],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/fb7/fb71694eb13c4e0f2da02aa7f5d28f04.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-dungeon-of-naheulbeuk-the-amulet-of-chaos-seas"
+  },
+  "3D PUZZLE - OutPost": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/ddf/ddff8ae5a8a037782266a0ca6e944e09.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/3d-puzzle-outpost"
+  },
+  "Let's Build a Zoo + Dinosaur Island": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Revita - Original Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Dungeon Of Naheulbeuk: The Amulet Of Chaos": {
+    "genres": [
+      "RPG"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/48f/48f36cc7375360aa341c4e9f55955844.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-dungeon-of-naheulbeuk-the-amulet-of-chaos"
+  },
+  "Fears Scream or Die - Virtual Circus": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Let's Build a Zoo + Aquarium Odyssey": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Regalia: Of Men and Monarchs": {
+    "genres": [
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/1bd/1bd1b2fd25340c970c478da87baf7b18.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/regalia-of-men-and-monarchs"
+  },
+  "Dragon Star Varnir Deluxe Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Fears Scream or Die": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Emerald Burst": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Realpolitiks - New Power": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/bd6/bd658f9dc59be406f50656633a68f919.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/realpolitiks-new-power"
+  },
+  "Dragon Star Varnir": {
+    "genres": [
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/175/175f690a34aa54104daa7be83f07e323.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dragon-star-varnir"
+  },
+  "Scare 30%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Boti: Byteland Overclocked - Click or Treat": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Realpolitiks II Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Disc Room": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/f88/f88d992e78f533684f1965bee823f062.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/disc-room-2"
+  },
+  "Save Giant Girl from monsters": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b2f/b2f03227c01befe880f84a7fbd8bca68.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/save-giant-girl-from-monsters"
+  },
+  "Hypnospace Outlaw": {
+    "genres": [
+      "Simulation"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/112/112ebaa7f44e9b720d6a47a16af245d2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hypnospace-outlaw"
+  },
+  "Realpolitiks": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/33a/33aeebb6f2408b18440f522f7d6bab07_QMTIPYZ.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/realpolitiks"
+  },
+  "Derpy Conga": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/5d0/5d0fb9db9d709e58e8d890030efe846f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/derpy-conga"
+  },
+  "Sales november 2023": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Let's Build a Zoo": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/399/3998fc3dac9da097c980680464e1eeee.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lets-build-a-zoo"
+  },
+  "Port Royale 4: Extended Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Definitely Not Fried Chicken": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/7a6/7a6fdb5c56f60b0ef0adebb7b8b2f898.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/definitely-not-fried-chicken"
+  },
+  "Sales 2023 November 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Nowhere Prophet": {
+    "genres": [
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/0d9/0d915d82842d514c621c4ca91135f52b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/nowhere-prophet"
+  },
+  "Pesterquest": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/09c/09c91a8e9b718909e8c2fbf3cff1e597.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/pesterquest"
+  },
+  "Deep Sky Derelicts: Definitive Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "SALE SALE November 2023 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Let's Build a Zoo: Dinosaur Island": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Oxide Room 104": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/e7c/e7cab15e02755da713ea534419f9b058.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/oxide-room-104"
+  },
+  "Death to Spies: Moment of Truth": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Sale 90% Jan 2024": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Let's Build a Zoo Ultimate Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Outward: The Three Brothers": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Death to Spies": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/games/472/47264311e4c1feb004b375f4f47104e0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/death-to-spies"
+  },
+  "Sale 2023 55 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Boti: Byteland Overclocked": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/670/6708ba7b5ec6d746f6f0770304f0027a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/boti-byteland-overclocked"
+  },
+  "Outward - The Soroboreans": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Death end re;Quest 2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Sale Dec 2023 95%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Special Agent Training": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/a5b/a5b09124db387049177c3811f5573fee.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/special-agent-training"
+  },
+  "Outward OST": {
+    "genres": [],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/80a/80ad4f52b8c1658c186a26be39626059.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/outward-ost"
+  },
+  "Darksiders III - Keepers of the Void": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Usal - Run and Hide": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Magic Patrol Envoy": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b71/b710ddffcc6ecfc2679be696b54b5540.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/magic-patrol-envoy"
+  },
+  "Official Vampire: The Masquerade - Coteries of New York Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Darksiders III: Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "R 2023 November": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Pinball FX - Pacific Rim Pinball": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Not Tonight - One Love": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Darksiders III - The Crucible": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "ReX": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/34f/34f3a674d7621a3b31c4672e893cf324.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rex"
+  },
+  "DreamWorks Pinball": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Not Tonight": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/617/6173ebd9a0ed696369e25a9066e57a68.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/not-tonight"
+  },
+  "Darksiders Blade & Whip Franchise Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Puzzle October 2023": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Winter Survival": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Simulation"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/365/365972b8dc6f44eb070cc09d20391e48.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/winter-survival-2"
+  },
+  "Nocturnal": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/82c/82c5398c5e11b538f0bbec81e3221f1b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/nocturnal-2"
+  },
+  "Cuban Missile Crisis": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2005,
+    "image_url": "https://media.rawg.io/media/screenshots/f89/f89a70d39d48ab4e753f96e7e621cbec.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cuban-missile-crisis"
+  },
+  "Publisher's Pack 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "COMMANDO INFERNO": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Noctropolis": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "release_year": 1993,
+    "image_url": "https://media.rawg.io/media/screenshots/3e2/3e2b7ef84ca138cd6091b663459b6a7e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/noctropolis"
+  },
+  "Conflict : Denied Ops": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2008,
+    "image_url": "https://media.rawg.io/media/screenshots/58d/58dea937cb848952b3734bed14829569.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/conflict-denied-ops"
+  },
+  "Publisher 2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "MISSION ETERNAL SOULS": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Next Big Thing": {
+    "genres": [
+      "Adventure",
+      "Family"
+    ],
+    "release_year": 2011,
+    "image_url": "https://media.rawg.io/media/screenshots/088/088a060a32dad171161ca095d217d47b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-next-big-thing"
+  },
+  "Company of Crime: Official Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Publisher 1": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Commando: Hell's Target 3D": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "New Super Lucky's Tale": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Platformer"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/880/880ca9c8cb5b3270c719c0202f27f2a7.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/new-super-luckys-tale"
+  },
+  "Clocker": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/b87/b87b22058445cffc563abd469efe771c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/clocker"
+  },
+  "Hidden Two Porter in the Castle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Songs Of Silence": {
+    "genres": [
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/e7c/e7cdad9636379e6d6b7e5e1df618a045.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/songs-of-silence"
+  },
+  "Neptunia Virtual Stars - Towa Kiseki (Character & Story)": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Camp Sunshine": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/ee4/ee48b685e74630bea41e0aeb63030e4d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/camp-sunshine"
+  },
+  "Play with Translate_3": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Red Mission": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
