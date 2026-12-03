@@ -20751,5 +20751,663 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Tibor - Tale of a Kind Vampire": {
+    "genres": [
+      "Action",
+      "Arcade",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2009,
+    "image_url": "https://media.rawg.io/media/screenshots/465/465330fa6f33c864a67fea7b8ac70f69.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tibor-tale-of-a-kind-vampire"
+  },
+  "Call of Juarez™": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Edge of Memories - Legacy Costume Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "MAFIA HOTEL": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tomb Raider I-III Remastered": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Scarlet Nexus": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/27c/27cb94ed1763fec383fb99151580095a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/scarlet-nexus"
+  },
+  "Zombodesert": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/411/41178bbc339a8afbf9cbbbe8f15d5bcb.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/zombodesert"
+  },
+  "Haunted Forest": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/0be/0be21cbc5261c726402a03dabed8344f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/haunted-forest-2"
+  },
+  "Shaq-Fu: A Legend Reborn": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/8bd/8bd5180e0ae9871ed2972732481dc2b9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/shaq-fu-a-legend-reborn"
+  },
+  "Rock'n Roll Defense": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Wild Animals Transporter": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dead World: Survival": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Overcooked: Gourmet Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Road Scars: Origins - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lunatic Taxi Driver": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "CrimeBot 2: Unsolved Cold Case": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/533/5331f72d64ea04bffd5fe1c2c9c019a3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/crimebot-2-unsolved-cold-case"
+  },
+  "Moon Hunters": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/ec6/ec659635f538be22bab35d9c402f774b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/moon-hunters"
+  },
+  "Road Scars: Origins": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Racing"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/3e1/3e1c8dbb33f832353cea078ba40f6eaa.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/road-scars-origins"
+  },
+  "Desert Special Forces": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "My Anime Girlfriend": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dude, Where Is My Beer? Fan Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Razortron 2000": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Racing"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/a75/a757bb0da7f530357a3a5678a197afcd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/razortron-2000"
+  },
+  "Fox Golf": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b37/b37e68c2bca191e61a34e7fbe7a4b09b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/fox-golf"
+  },
+  "Hell Let Loose - German Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dude, Where Is My Beer?": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/675/67572194ad151304d45fb764f6d4dfc8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dude-where-is-my-beer"
+  },
+  "Polygoneer - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Fight till the End!": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/a84/a840285501453434b04d3738f6828b3c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/fight-till-the-end"
+  },
+  "Hell Let Loose - The US Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Blasphemous": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Platformer"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/b01/b01aa6b2d6d4f683203e9471a8b8d5b5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/blasphemous"
+  },
+  "Polygoneer": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Animals vs Animals": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hell Let Loose - Soviet Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Batora: Lost Haven - Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Planes, Bullets and Vodka": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/458/4580f717c4d888171124678986a27544.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/planes-bullets-and-vodka"
+  },
+  "BotMobile": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/6d9/6d92ece0baa3847e74278e4352b6dc25.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/botmobile"
+  },
+  "Fxxxxxxx Kim": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Batora: Lost Haven": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/731/7319cf8861b876c6e3784a484ddfaae1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/batora-lost-haven"
+  },
+  "Ni no Kuni™ II: Revenant Kingdom": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Ultimate Shot": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/5d4/5d43ffa2e8073ee5fa36099aa2a251a8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-ultimate-shot"
+  },
+  "Battle Pass": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tomb Raider: Underworld": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2008,
+    "image_url": "https://media.rawg.io/media/games/341/3413d7275fb1e919f00a925df8288b77.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tomb-raider-underworld"
+  },
+  "Monica e a Guarda dos Coelhos": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/6de/6dee88b989e9e3e58ab8e54cd8928984.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/monica-e-a-guarda-dos-coelhos"
+  },
+  "Supreme Race on Highway": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Racing",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/6dc/6dc04a68449a40b45d796da10dbc69b0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/supreme-race-on-highway"
+  },
+  "Madness Starts Young": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/614/614c624aefffe38e7f949d8df4c9200c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/madness-starts-young"
+  },
+  "Tomb Raider: Anniversary": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/games/791/791abcd56601482964f0fee6d8ab6a61.jpeg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tomb-raider-anniversary"
+  },
+  "Hyper Simon X - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Space Route": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Racing",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/265/265c7f522af2fc2d4f1e10a6f64dd0cd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/space-route"
+  },
+  "CRUELTY": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/fea/fea1ab8328f69e26341c65f98929fe19.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cruelty"
+  },
+  "Dream": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hyper Simon X": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "School Bus Driver Simulator": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Racing",
+      "Simulation"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/edf/edf6ecccadabe6b761bb995e7b7b7464.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/school-bus-driver-simulator"
+  },
+  "Street Fighting Simulator": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty II": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dragon's Dogma: Dark Arisen": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/games/639/639ce7d7fecbb9f0717e9fbc1180f8f8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dragons-dogma-dark-arisen"
+  },
+  "SCALEPLANET": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/87f/87f22bad92781da133f414b3636ddf86.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/scaleplanet"
+  },
+  "Suzerain - Supporter Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tomb Raider: Legend": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2006,
+    "image_url": "https://media.rawg.io/media/games/9d4/9d45e22df640fcb6f4b754aa3491ae09.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tomb-raider-legend"
+  },
+  "Dragon Ball FighterZ": {
+    "genres": [
+      "Action",
+      "Fighting"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/96b/96b9420bbd4bd1b79bf2a67f7779733a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dragon-ball-fighterz"
+  },
+  "Play with Translate_2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "TV Head: Eight Pages": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/33a/33acf5ab20d7d0e13f815e348e1f96c4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tv-head-eight-pages"
+  },
+  "King's Bounty II - Duke's Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Digimon World: Next Order": {
+    "genres": [
+      "RPG"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/games/812/812320dbc2acc3b1c4ac9883d1c1456e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/digimon-world-next-order"
+  },
+  "Play with Translate_1": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Backrooms Doors": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/030/0307a73baada88a196f4dd2d7683c8c8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/backrooms-doors"
+  },
+  "Tomb Raider I-VI Remastered": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Platformer"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/games/402/402d79af051a818e52cdd22e99d7354a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tomb-raider-i-vi-remastered"
+  },
+  "Digimon Survive": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/566/566024ad65f27af6e2c2acfadb14c33a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/digimon-survive"
+  },
+  "Spaace - Planets Battle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "T-Rex Dinosaur Game": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Neckbreak": {
+    "genres": [],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/1f1/1f1e31bb12582e2ebcbf88252f9dab5c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/neckbreak"
+  },
+  "Cyberhunt - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Particula": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/676/676980aa78adec19a441f0c56ea502ba.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/particula"
+  },
+  "Gas Station Simulator - Fly me to the moon bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "FLAKE The Legend of Snowblind": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/e22/e2236b4559bf7b7f429fce604c25c405.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/flake-the-legend-of-snowblind"
+  },
+  "Cyberhunt": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/1aa/1aabe397bcafac89f80fb9585d703377.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cyberhunt"
+  },
+  "Casual2d - Old Retro Shooter": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gas Station Simulator - DLC Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Ziggurat": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG",
+      "Shooter"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/screenshots/929/92962e1c3902b9a89b91c09c8f1a17b2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/ziggurat"
+  },
+  "Blackout Z: Original Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Old 3 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Blood Hunting": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/099/099ab5ea6edecf3bd2861209c20ca4a8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/blood-hunting"
   }
 }
