@@ -21409,5 +21409,676 @@
     "image_url": "https://media.rawg.io/media/screenshots/099/099ab5ea6edecf3bd2861209c20ca4a8.jpg",
     "status": "matched",
     "rawg_url": "https://rawg.io/games/blood-hunting"
+  },
+  "Crypt of the Necrodancer": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/games/70a/70a7a7b21d8fdf5f19622e5e14599bcd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/crypt-of-the-necrodancer"
+  },
+  "Bighead Runner - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "World of Warships — Starter Pack: Ishizuchi": {
+    "genres": [
+      "Action",
+      "Simulation"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/264/2641a4f9dba76670f19cfe3bef448e53.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/world-of-warships-starter-pack-ishizuchi"
+  },
+  "Strange Antiquities": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/80f/80f42aff93e9e52faf204425963c5088.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/strange-antiquities"
+  },
+  "Wizardry 6 and 7": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Bighead Runner": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/a0c/a0cda824e0717248b5ad9d1214553b58.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bighead-runner"
+  },
+  "Clown Madness": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/472/472fdae98d7b0a1036254617ba822733.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/clown-madness-2"
+  },
+  "Starfish Simulator 👍": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Volgarr the Viking": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Platformer"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/screenshots/218/2184086b78ff972f35855d72a3f186d1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/volgarr-the-viking"
+  },
+  "Call of Juarez: Gunslinger": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/games/a86/a86ce0afaf2d5ec2b0f048989f01795e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/call-of-juarez-gunslinger"
+  },
+  "ChainSlayer": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/925/925ead0baff9ae9d686718bddfbfae20.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/chainslayer"
+  },
+  "Lizard Slayer": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/203/203c76843fcb3ebc62c84adbc5e56642.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lizard-slayer"
+  },
+  "Unbound: Worlds Apart": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/09c/09c8385be90b1303d98016f40d7a1146.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/unbound-worlds-apart"
+  },
+  "Zengeon": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/139/139689bae4731fabcba7eb17050bf431.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/zengeon"
+  },
+  "Egg Reality": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/c9d/c9dc72d627a55b6d0ecfc9b282f12405.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/egg-reality"
+  },
+  "ANONYMOUS HUNTING SIMULATOR": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/e82/e826f7fa167d85fb0e97f6b94478c373.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/anonymous-hunting-simulator"
+  },
+  "Space Crew Legendary Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "TOKYO GHOUL:re [CALL to EXIST]": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Red Hood: Hunting the Wolf": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/72b/72b1ac5b210605fc9f6cef8700dbc7a5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-red-hood-hunting-the-wolf"
+  },
+  "THE MEME HUNTER": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/f23/f2342f9d436484e47a8dae486aa3b6a4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-meme-hunter"
+  },
+  "Slain: Back From Hell Deluxe Edition Upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Super Mombo Quest": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Platformer"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/8e3/8e3ed938b10a8381961633d2f8018454.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/super-mombo-quest"
+  },
+  "ReHash": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/428/428d804f305d672b7733662335f7b7f5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rehash"
+  },
+  "Gas Station Simulator - Tidal Station Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Serment - Contract with a Devil": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/734/734660c96573537cf77319d559d2ed7e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/serment-contract-with-a-devil"
+  },
+  "RESIDENT EVIL 2 (2019)": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "PIZZA WESTERN 🍕": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/0a8/0a826e4420eef8676d33e17dbe59b0a7.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/pizza-western"
+  },
+  "Pawbay: Proud Parents": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Satellite Reign Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "MORTAL KOMBAT 1": {
+    "genres": [
+      "Action",
+      "Fighting"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/games/155/155087d7b9c1225cda0ab9e586b6374d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/mortal-kombat-1-2023"
+  },
+  "ArchWilio": {
+    "genres": [
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/090/09063b4c4219cb6a932a1d00579f07b9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/archwilio"
+  },
+  "Dead by Daylight: Terrifier Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Mind Scanners": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/f93/f93ee651619bb5b273f1b51528ee872a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/mind-scanners"
+  },
+  "BioShock: The Collection": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/abd/abd7b98d0ebe13e7e8f2b3bb8300bc0b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bioshock-the-collection"
+  },
+  "Realm Of Keys": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Road Battle- City Streets": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Legends of Eisenwald: Knight's Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Nemezis: Mysterious Journey III": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dangerous Arena": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/140/140fd4033b6c3c1bcc02a5ccd9d263e9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dangerous-arena"
+  },
+  "Mates and Crates": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Blood Omen 2: Legacy of Kain": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Beholder - Blissful Sleep": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/8a5/8a5d234547f6ad8c91fff3eba95cb223.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/beholder-blissful-sleep"
+  },
+  "ReRise": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/3de/3dec893807786125f4db3ae59f18ecde.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rerise"
+  },
+  "Suzerain Stories Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Bounty: Warriors of the North - Complete Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Monster Meals": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/06c/06ca1e2ac3f4e5b726cc716f91c350e3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/monster-meals"
+  },
+  "ZeroZone2020": {
+    "genres": [
+      "Action",
+      "Strategy"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/35e/35e7692f6424231992e54f1908242810.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/zerozone2020"
+  },
+  "Volleyball Coach Simulator 2027": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Kingdom Come: Deliverance Royal Edition": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/649/649f00ec100df572c942fc822465f9a5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kingdom-come-deliverance-goodie-pack"
+  },
+  "Mortal Kombat™ 1: Khaos Reigns Expansion": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Transporter Truck Simulator": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Racing",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/a6f/a6f875f2994822041deadd8bd288e7f9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/transporter-truck-simulator"
+  },
+  "FATAL FURY: City of the Wolves - Revenge Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Kingdom Come: Deliverance": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/d8f/d8f3b28fc747ed6f92943cdd33fb91b5.jpeg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kingdom-come-deliverance"
+  },
+  "The Falconeer": {
+    "genres": [
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/166/1663b397065c8e127fc24916ca48249b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-falconeer"
+  },
+  "Stickman Synthwave Escape": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/034/03476fff6fb4bc0a513ad92446d29fbc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/stickman-synthwave-escape"
+  },
+  "Kong: Survivor Instinct": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/games/ca9/ca9845505587e42f43220771c1213b3b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kong-survivor-instinct"
+  },
+  "KAPIA Original Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Deliver Us The Moon": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/4c0/4c00f2f0436cde8c5eaecbf7607aff7c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/deliver-us-the-moon"
+  },
+  "ReHarmony": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/1b6/1b61fcf47b682fd0064324c514854abd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/reharmony"
+  },
+  "Gas Station Simulator - Airstrip": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "ITTA": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/073/073bd3785f465f101104571f1ad75104.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/itta"
+  },
+  "Call of Juarez®: Bound in Blood": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2009,
+    "image_url": "https://media.rawg.io/media/games/f43/f43c9742f8e8300e5a4d22ffa2d7ac08.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/call-of-juarez-2"
+  },
+  "Particle Wars": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/482/482fa6f773cdb8bc15c6e244944e4a60.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/particle-wars"
+  },
+  "Gas Station Simulator - Tidal Wave": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Iron Harvest - Operation Eagle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Life is Strange Remastered Collection": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/4f7/4f75ebb4facfebd19857926538706c17.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/life-is-strange-remastered-collection"
+  },
+  "October 2023 Mega 1 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gray Zone Warfare - Supporter Edition Upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Iron Harvest": {
+    "genres": [
+      "Action",
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/8b7/8b7c5b4656959c608b8fcc23f166d7e0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/iron-harvest"
+  },
+  "Tinykin": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/2a3/2a35da986abc10082c27c3d230ccf1e1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tinykin"
+  },
+  "October 2022": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gray Zone Warfare - Supporter Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Inspector Gadget: Mad Time Party": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/games/2a2/2a2eb70e7d6d54fe97826a9636276846.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/inspector-gadget-mad-time-party"
+  },
+  "Speed Limit": {
+    "genres": [
+      "Action",
+      "Arcade"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/7dd/7dd7adb7c43f948a8f9b15ce9d4ecd8e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/speed-limit-2"
+  },
+  "November 2023 5 games": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gray Zone Warfare": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Massively Multiplayer",
+      "Shooter"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/695/69583b4a5b943d4e6aecfcad0e5c68c3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/gray-zone-warfare"
+  },
+  "The Inheritance of Crimson Manor": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Puzzle"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/de4/de4e7e418f6b8870e4b98b7eb6c6f7ae.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-inheritance-of-crimson-manor"
+  },
+  "Road Scars: Origins - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "November 2023 Interesting 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Blind Date Plan": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
