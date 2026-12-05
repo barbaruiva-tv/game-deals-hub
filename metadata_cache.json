@@ -22659,5 +22659,619 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Darkest Dungeon Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Latarnix Puzzle": {
+    "genres": [
+      "Casual"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/455/45532d0a3cce4dc0e71d1ed618b22a42.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/latarnix-puzzle"
+  },
+  "MXGP 24: The Official Game - Fox Holeshot Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "HITMAN 3 - Street Art Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Darkest Dungeon": {
+    "genres": [
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/fd9/fd92f105dcd6491bc5d61135033d1f19.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/darkest-dungeon"
+  },
+  "Mortal Kombat™ 1: Khaos Reigns Kollection": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Crown Wars - Sacred Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Island Cities - Jigsaw Puzzle": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/f01/f01bc751d0b3cd4334c873aef2e4829e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/island-cities-jigsaw-puzzle"
+  },
+  "Danger Scavenger": {
+    "genres": [
+      "Action",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/f14/f14364824a51b97e5a363f3642fa4e4f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/danger-scavenger"
+  },
+  "Sky Racket": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/eb6/eb641a432d779bac4dbd1c7621ca8054.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/sky-racket"
+  },
+  "Mix March 2023 6 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "HITMAN 3 - Sarajevo Six Campaign Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Crystal Caves HD": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/d33/d33b1833086ac6cab9e8c0af0173b3b5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/crystal-caves-hd"
+  },
+  "OutRage: Fight Fest": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Massively Multiplayer"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/802/80212a27c59417d7a6112d58f5b5087e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/outrage-fight-fest"
+  },
+  "Mix March 2023 5 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gas Station Simulator - Can Touch This": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Castle on the Coast": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/d6d/d6d4f6067c2e7b3e8dd1269c1a4f5a03.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/castle-on-the-coast"
+  },
+  "Marvel vs. Capcom: Infinite Character Pass": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Mix March 2023 3 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Vagrus - The Riven Realms Season Pass": {
+    "genres": [],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/d68/d68be952de7d386886e9a889a495bcf0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/vagrus-the-riven-realms-season-pass"
+  },
+  "Call of Cthulhu": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/1b8/1b8a3ed646ccea6375bd4d4b7dd67aa4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/call-of-cthulhu-the-official-video-game"
+  },
+  "Kao the Kangaroo": {
+    "genres": [
+      "Action",
+      "Platformer"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/9e5/9e583cf16bf69c41360b11f270960304.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kao-the-kangaroo-2022"
+  },
+  "Mix March 2023 - 2 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Fishing Planet: Christmas Giant's Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Bonkies": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/fa6/fa6db85fba60155a3909f46335a32053.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bonkies"
+  },
+  "Explosive Candy World": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/ed7/ed74177e9af6780a746c8173deaa20e9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/explosive-candy-world"
+  },
+  "Mix March 2023": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Backrooms: Found Footage": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/c4e/c4e16f51f28ac96cbb2e6737e94ae978.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/backrooms-found-footage"
+  },
+  "Bomber Crew - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Rift Racoon": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/808/808579a3540816534f47782b05cb83ae.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rift-racoon"
+  },
+  "3D PUZZLE Dark Fantasy": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/ce7/ce765312865b51b255ed42a9d2a29969.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/3d-puzzle-dark-fantasy"
+  },
+  "Tip Club Empire": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Blacksad : Under the Skin": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/400/4002753ab3a1275bb1e46aa9fe2c3592.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/blacksad-under-the-skin"
+  },
+  "Dimensional Animals": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/337/337b62a2aeb4fee9c9e7fa9a4e85f554.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dimensional-animals"
+  },
+  "Casual2d - Metal Strike": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Become Emperor! My Trillion Beauties Planet Empire": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Black Moon Chronicles": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 1998,
+    "image_url": "https://media.rawg.io/media/screenshots/5c0/5c0e95b8324c08b479d524cd053e2dac.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/black-moon-chronicles"
+  },
+  "Witcheye": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Puzzle"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/697/69786b2a70b3c4628bd73b83a8fc8735.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/witcheye"
+  },
+  "Memories of a Vagabond": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/screenshots/334/3341d2412c3ab1991ed6f5e0f63ccb2a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/memories-of-a-vagabond"
+  },
+  "Deadhaus Sonata": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/dda/dda145132763bb21f22cf2145e221fc4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/deadhaus-sonata"
+  },
+  "Beholder": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/40a/40ab95c1639aa1d7ec04d4cd523af6b1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/beholder"
+  },
+  "Shattered Heaven": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/e4a/e4ac3303ac90af1acfa5c2e70ddc347d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/shattered-heaven"
+  },
+  "MEMORIES Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Falling in love with stockings": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Asterix & Obelix XXXL: The Ram From Hibernia": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/a2a/a2a2dae25f6651129b01651fbf5f5ecd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/asterix-obelix-xxxl-the-ram-from-hibernia"
+  },
+  "Whisker Waters": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/1f7/1f7d2b942778c80b5ceeacb95acaf164.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/whisker-waters"
+  },
+  "Fallalypse Memorial Park of Hypoxia": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gas Station Simulator - RV Camp": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Asterix & Obelix XXL 3 - The Crystal Menhir": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "SteamWorld Build": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/games/ad6/ad69e5e89dead3b7616dddf68819203a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/steamworld-build"
+  },
+  "Master of Control": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Suzerain: Kingdom of Rizia": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Asterix & Obelix Slap Them All! 2": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/914/91493b1eba4c611c9b5bdaceb33aebbf.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/asterix-obelix-slap-them-all-2"
+  },
+  "Wizard with a Gun": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/9c7/9c7a997be57e9edfa39ee8ec032339ec.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/wizard-with-a-gun"
+  },
+  "Masked Shooters 2": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/70b/70b5bcd13c43d926fce75de852796941.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/masked-shooters-2"
+  },
+  "A Cat for Christmas Eve": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Asterix & Obelix: Slap them All!": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/a48/a48ff24c0e273c4461005acb7c454b0d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/asterix-obelix-slap-them-all"
+  },
+  "Whispering Willows": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Platformer",
+      "Puzzle"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/screenshots/bca/bca26f6a8d42f59f8c23456ae9f731ce.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/whispering-willows"
+  },
+  "Masked Shooters": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/8f8/8f89ace637249d3689448191c49a9ce0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/masked-shooters"
+  },
+  "Neon & Bones": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Ash of Gods: Fan Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Trek to Yomi": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Platformer"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/bc5/bc53067cffecb71129fcb0b4fbf0e922.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/trek-to-yomi"
+  },
+  "Many Dec 2023 SALE 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Fell in love with coser 16": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Ancestors Legacy Digital Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Swords of Ditto: Mormo's Curse": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hexaluga MAGIC POT&TER BATTLEGROUNDS": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Arizona Sunshine - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Alfred Hitchcock - Vertigo - Digital Deluxe Upgrade": {
+    "genres": [],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/7b9/7b9a78e0c96a09106bb62c657c9c10a6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/alfred-hitchcock-vertigo-digital-deluxe-upgrade"
+  },
+  "Supreme Commander 2": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2010,
+    "image_url": "https://media.rawg.io/media/games/5db/5db33e1b461c60cdbfe48a5f4837101d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/supreme-commander-2"
+  },
+  "Madness 2023 1": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Silver Pines - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Alfred Hitchcock - Vertigo - Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Supreme Commander Forged Alliance": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/screenshots/bb4/bb41da0fc0e3839f426ba476a9d644ef.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/supreme-commander-forged-alliance"
+  },
+  "Last Day of Zombies": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/c15/c150d1763de8d675dd99f8217c474f64.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/last-day-of-zombies"
+  },
+  "Mestre Do Conhecimento": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Alfred Hitchcock - Vertigo": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/074/074e642bdfa4a6b774977a2222dfd4ea.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/alfred-hitchcock-vertigo"
+  },
+  "Supreme Commander": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/screenshots/bac/bac1670a3d55d603171224368cb8bed8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/supreme-commander"
+  },
+  "JUNE MIX 90%": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "TerraScape Ancient Egypt": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
