@@ -24530,5 +24530,764 @@
     "image_url": "https://media.rawg.io/media/screenshots/e78/e78fd27bb685f66a75438bfe3833b010.jpg",
     "status": "matched",
     "rawg_url": "https://rawg.io/games/challenge"
+  },
+  "Aeterna Chronicles: Sprout of Hate": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "My Night Job": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/b24/b24fe6ad6c74f6137133fbbe2195a99c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/my-night-job"
+  },
+  "Hunting Simulator 2": {
+    "genres": [
+      "Action",
+      "Shooter",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/236/236a2ae5c11094bb12d0002a0f1a37b6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hunting-simulator-2"
+  },
+  "Volley Pals": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Sports"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/270/270e1aa992aa699a84e5490d28a856c3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/volley-pals"
+  },
+  "After Us": {
+    "genres": [
+      "Adventure",
+      "Platformer"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/games/7c4/7c4625ca5e67bd6224c044fce030a2a6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/after-us-2"
+  },
+  "Monster Hunter World: Iceborne Master Edition Digital Deluxe": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "HOT 2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "As Long As She Forgot": {
+    "genres": [],
+    "release_year": 2026,
+    "image_url": "https://media.rawg.io/media/screenshots/41d/41da890d9b6a74376fb9a3a31ac36342.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/as-long-as-she-forgot"
+  },
+  "Banzo - Marks of Slavery": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/9ff/9ff14051c21555e1ecdc4c62a9ffeec6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/banzo-marks-of-slavery"
+  },
+  "HOT AND RELAX": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "CosmoPirates": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/db8/db8e79fefc7d6153209ed60764b2e83b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cosmopirates"
+  },
+  "Bacon Tales - Between Pigs and Wolves": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/49b/49b01a3fca15f259a745b7895500d952.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bacon-tales-between-pigs-and-wolves"
+  },
+  "HOT": {
+    "genres": [
+      "Platformer"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/dcc/dcca251e87b85a8cdd6d972e0083171f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hot"
+  },
+  "Echoes of the End: Enhanced Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "I See Red": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden World War II Top-Down Five 3D": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Bramble: The Mountain King": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/games/d1f/d1f058e4c29abbfbb2ce16c08f626e62.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bramble-the-mountain-king"
+  },
+  "Flora's Fruit Farm": {
+    "genres": [
+      "Casual"
+    ],
+    "release_year": 2009,
+    "image_url": "https://media.rawg.io/media/screenshots/0a1/0a1ffb8434061b049a83f1418688cfb5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/floras-fruit-farm"
+  },
+  "Hidden World 5 Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/2e4/2e4d5434f9443b0793fb5cbb4c6b24cc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-5-top-down-3d"
+  },
+  "The Last Express Gold Edition": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/games/a3a/a3ac7194d9a76a7d20166bd421f2ffc3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-last-express-gold-edition"
+  },
+  "Ys VI: The Ark of Napishtim": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden World 6 Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/06c/06c821b6a8ff41476cac5212e298767c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-6-top-down-3d"
+  },
+  "Tomb Raider Definitive Survivor Trilogy": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/325/325d1c734af64e754031433644cfb7f0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tomb-raider-definitive-survivor-trilogy"
+  },
+  "Punhos de Repúdio - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden World 7 Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/715/71542ac19f243eed95f1842854155642.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-7-top-down-3d"
+  },
+  "METAL EDEN": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Shooter"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/games/cc2/cc214573e315a7383e44d2e60329fc7a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/metal-eden"
+  },
+  "Punhos de Repúdio - Digital Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden World 8 Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/846/8460d171f5bb6c4a492b0ddaf8671042.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-8-top-down-3d"
+  },
+  "Rage in Peace Collector's Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Monster Hunter World: Iceborne - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden World Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/6db/6db269f54364d437b05a448092098854.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-top-down-3d"
+  },
+  "The Axis Unseen - Hunter Bundle": {
+    "genres": [],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/11d/11d33802ec91498fc6b7a62c5f9c93a1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-axis-unseen-hunter-bundle"
+  },
+  "SENRAN KAGURA Bon Appetit! - Full Course": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden World 9 Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/849/84990b2299a7c015e6a5c1bd7f8add7e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-9-top-down-3d"
+  },
+  "The Axis Unseen - Digital Journal": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Kandagawa Jet Girls Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden World 4 Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/879/8791b215dbf559ea6ed0d7eb8f2c67c7.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-4-top-down-3d"
+  },
+  "The Axis Unseen + Digital Journal Bundle": {
+    "genres": [],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/121/121a93cb97d5a17b2a0201bd2211a352.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-axis-unseen-digital-journal-bundle"
+  },
+  "Spinch": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/f03/f034909fbcbe1a0ebf0a509ff603e8f9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/spinch"
+  },
+  "Hidden World 3 Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/64b/64ba3cb84b21e59fe525ff20edd070a6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-3-top-down-3d"
+  },
+  "Techland Action Bundle": {
+    "genres": [],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/728/728fa1a6cf36da77c83a70a5c88d1c7f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/techland-action-bundle"
+  },
+  "Farmagia - Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden World 10 Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/601/601360542a35625ced578a62f587ac31.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-world-10-top-down-3d"
+  },
+  "Inifinite Space III: Sea of Stars - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Nitroplus Blasterz: Heroines Infinite Duel": {
+    "genres": [
+      "Action",
+      "Arcade",
+      "Fighting"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/f39/f39de7a61bd3770ad25fd9988cd47faf.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/nitroplus-blasterz-heroines-infinite-duel"
+  },
+  "Hidden Western Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/366/366553aeb7bfd61ff113e16dbaa1f80e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-western-top-down-3d"
+  },
+  "Infinite Space III: Sea of Stars": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Legendary Creatures 2": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/04a/04aa290cd4eb2d4e7f7fe39be577b6ca.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/legendary-creatures-2"
+  },
+  "Hidden Western Frontier Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/b6d/b6d375c3849aa5e64203ea25ad879aeb.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-western-frontier-top-down-3d"
+  },
+  "Dungeons of Dreadrock": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Puzzle",
+      "RPG"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/efa/efa54dd8d3e1a8efebfd7dcb4c77e0eb.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dungeons-of-dreadrock"
+  },
+  "Rise of the Triad: Ludicrous Edition": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/55c/55cbad80cb2093b58bb274640effc55b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rise-of-the-triad-ludicrous-edition"
+  },
+  "Hidden Two Western": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Axis Unseen Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Llamasoft: The Jeff Minter Story": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/368/3683a6672ba450cecb03a221c2c15ba8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/llamasoft-the-jeff-minter-story"
+  },
+  "Hidden Two Water": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Axis Unseen + Original Soundtrack Bundle": {
+    "genres": [],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/055/055b8d050277fcb866d2dad16d07a7bd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-axis-unseen-original-soundtrack-bundle"
+  },
+  "RICO: London": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/900/9002210ad81f8959b4cff9d696ae543f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rico-london"
+  },
+  "Hidden Village Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/cde/cde0ce913bbc8a11e01e889d11cbfa53.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-village-top-down-3d"
+  },
+  "Flint: Treasure of Oblivion - Digital Deluxe Upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Clive 'N' Wrench": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden Two Town": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Symphonia - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Final Vendetta": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/714/714a0057da6541f63fbe105c82dc69d0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/final-vendetta"
+  },
+  "Collab All Top-Down": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Pathfinder: Wrath of the Righteous - Game of the Year Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Neon Apex: Beyond the Limit": {
+    "genres": [
+      "Racing"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/1cf/1cfa7f5f003fb973360d5c4fbcf43ecc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/neon-apex-beyond-the-limit"
+  },
+  "Hidden Tavern Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/993/99336eec7945028d44be272df7167334.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-tavern-top-down-3d"
+  },
+  "Chernobylite - Black Smoke Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Stratogun": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/325/325e315da5dc889161c878df8a381f92.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/stratogun"
+  },
+  "Hidden Space Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/979/9794238c168d37a06e55a21cdf57c399.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-space-top-down-3d"
+  },
+  "No Greater Glory: The American Civil War": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 1990,
+    "image_url": "https://media.rawg.io/media/screenshots/df1/df116f8820116ac331ff518c6833348e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/no-greater-glory-the-american-civil-war"
+  },
+  "Despot's Game: Dystopian Battle Simulator": {
+    "genres": [
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/139/139bd653d9980c906497b1411b7a912f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/despots-game-dystopian-army-builder"
+  },
+  "Hidden SciFi City Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/7d8/7d891a11aae7e31ee72368799152adaa.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-scifi-city-top-down-3d"
+  },
+  "FOX n FORESTS": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "STORY OF SEASONS: Friends of Mineral Town": {
+    "genres": [
+      "Casual",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/ef7/ef7339c15f7c8cb08c7981d5d1324077.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/story-of-seasons-friends-of-mineral-town"
+  },
+  "Hidden Prototype Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Racing",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/481/481a2a70fb79377f4b805c34b58e51a6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-prototype-top-down-3d"
+  },
+  "Symphonia": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/e79/e798477413a08e16369dc064dc55524b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/symphonia-2"
+  },
+  "LOST SPHEAR": {
+    "genres": [
+      "RPG"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/87a/87ad419f1cfc3c78b2ae4609b22fcc0d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lost-sphear"
+  },
+  "Hidden Post-Apocalyptic Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/154/1548543319be0c0ae0c122dc981e6404.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-post-apocalyptic-top-down-3d"
+  },
+  "Tomb Raider IV-VI Remastered": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
