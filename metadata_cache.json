@@ -25289,5 +25289,662 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Care Bears: To The Rescue": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/633/6336d2a072dc9feb3bbab8de2486dd39.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/care-bears-to-the-rescue"
+  },
+  "Super Dragon Ball Heroes World Mission": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/0a2/0a21aff8ca4db575bc7f8b6c9004a466.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/super-dragon-ball-heroes-world-mission"
+  },
+  "Run from the Cops!": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Julai": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/d2e/d2e5f128e18211f924f6997bc68a40fe.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/julai"
+  },
+  "Flint: Treasure of Oblivion - Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Men of War: Assault Squad 2 - Cold War": {
+    "genres": [
+      "Action",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/7ca/7caddb2ebd83f3e713b62d045e76e654.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/men-of-war-assault-squad-2-cold-war"
+  },
+  "TurboJoy": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Zi": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/018/01899129a7fe6d67f5090a1346bfe4c5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/zi"
+  },
+  "Footgun: Underground": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/5c0/5c09d874cce5af853228040fee6cd316.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/footgun-underground"
+  },
+  "LostWinds 2: Winter of the Melodias": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/534/534d29272318e5c24de56fee5d535d13.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lostwinds-2-winter-of-the-melodias"
+  },
+  "Speed Vortex": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/e31/e316dc9c032dad2a49a22d3da59b0ccc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/speed-vortex"
+  },
+  "Relicbound": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/506/506edceb6115b18d7c68c488c572d5a1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/relicbound"
+  },
+  "Tiny Breakers Camp": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/690/6908feb45d55117bcb245f2adee43386.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tiny-breakers-camp"
+  },
+  "LostWinds: The Blossom Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Aquabike Rush": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dead No Head": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/590/5905a8bc81645640263a877357548350.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dead-no-head"
+  },
+  "Creatures of Ava: Artbook & Original Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "LostWinds": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2008,
+    "image_url": "https://media.rawg.io/media/screenshots/1ea/1ea365fb68c572f77025524a26a3ab6b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lostwinds"
+  },
+  "Ammo Bounce": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Sports"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/a76/a76d2e0617157c7a7f419803a75bee97.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/ammo-bounce"
+  },
+  "Build Survivors": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Creatures of Ava: Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Immortals Fenyx Rising": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/d51/d51ada3b94bfd617bf91d4344ab81ce9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/gods-monsters"
+  },
+  "Master of 4 Swords": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Sports"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/277/277b88511f0344ec58f3c2fdd70984ce.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/master-of-4-swords"
+  },
+  "Wumbrik": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/35c/35cd5b959232af4195c25d7caf8bd6cf.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/wumbrik"
+  },
+  "Creatures of Ava: Deluxe Backpack Trinkets Set": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Assassin's Creed Valhalla - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tactical Ghost Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Backrooms Bodycam 2": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/a3d/a3d52192653a57de167b44bc3b165c08.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/backrooms-bodycam-2"
+  },
+  "Mr. Prepper": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/572/572056892c22dd11167667e259d95a00.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/mr-prepper"
+  },
+  "Assassin's Creed Valhalla": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/934/9346092ae11bf7582c883869468171cc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/assassins-creed-valhalla"
+  },
+  "Tactical Ghost + Soundtrack!": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Backrooms Bodycam": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/87c/87cb118a3880a3a4f52171224cbb9c7b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/backrooms-bodycam"
+  },
+  "The I of the Dragon Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Mega Man 11": {
+    "genres": [
+      "Action",
+      "Platformer"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/f75/f751a9a43abb507bf95f9b96cc79feac.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/mega-man-11"
+  },
+  "Tactical Ghost": {
+    "genres": [
+      "Action",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/b27/b2765a1f369e008f64e507ee24a649ff.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tactical-ghost"
+  },
+  "Terrorsepsis": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/1ff/1ffd2f5269f58d3ccbb59fb8ae5c6656.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/terrorsepsis"
+  },
+  "Dance of Cards": {
+    "genres": [
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/827/8278dd4bc9e13a0566e7d411aa73729a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dance-of-cards-2"
+  },
+  "MEGA MAN X DiVE Offline": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Blastforge Breach": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/e1f/e1fc5a00915d32ab3e33bc61468eb146.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/blastforge-breach"
+  },
+  "Trigger Tennis": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Sports"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/7f0/7f0dfe0cc7f9c4c5442e1fe531a5e8d5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/trigger-tennis"
+  },
+  "The Axis Unseen": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG",
+      "Shooter",
+      "Simulation"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/games/cb3/cb3c2fb165be8d168b8e181e6b37a6ea.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-axis-unseen"
+  },
+  "The Great War: Western Front": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/2fb/2fb53442d9307ee8b1a550d1e4b13461.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-great-war-western-front"
+  },
+  "Bombunter": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/421/42198c95295c843bc94e47b622d50642.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bombunter"
+  },
+  "Inside Soccer": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/5ae/5ae3c51559f3bfb4695ca4fb24ac8135.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/inside-soccer"
+  },
+  "The Murder of H.": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Cuban Missile Crisis: Ice Crusade": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/c2f/c2f4510a5df6241bf50b0013e3cdbf6a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cuban-missile-crisis-ice-crusade"
+  },
+  "Boom Buddy": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/bec/becdd765f3827c1c42ed1d38b09a6723.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/boom-buddy"
+  },
+  "VOIDRAVE": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tad the Lost Explorer": {
+    "genres": [
+      "Adventure",
+      "Casual"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/e76/e760a043186b85927429606504cdc4ee.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tad-the-lost-explorer"
+  },
+  "Captain Tsubasa: Rise of New Champions - Deluxe": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "GEM's Hentai - Ultimate Puzzle Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Stone Guardian": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/cf2/cf20948a1d6f676e8f568cf4f80ec5b4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/stone-guardian"
+  },
+  "Harmony: The Fall of Reverie": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Captain Tsubasa: Rise of New Champions Ultimate Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Upstream Ante": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/475/475eea2568c26bcc7515b011d7aa0ee1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/upstream-ante"
+  },
+  "theHunter: Call of the Wild™ - Hunting Starter Bundle (2025)": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Scars Above Original Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Never Alone Arctic Collection": {
+    "genres": [
+      "Adventure",
+      "Platformer",
+      "Puzzle"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/screenshots/85e/85ec050ffad108b5e1566490a6e8f7ac.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/never-alone-arctic-collection"
+  },
+  "Upstream Ante Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Zeal": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2008,
+    "image_url": "https://media.rawg.io/media/screenshots/c73/c73fd715d9c5c6ad8270e94cac8367eb.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/zeal"
+  },
+  "Floodland Stories and Art": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Game Corp DX": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Whiteout Frontier Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "9 Kings": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/9cd/9cd05239fbf572b58efb4f7f705c9b52.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/9-kings"
+  },
+  "Floodland Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Blueprint Tycoon": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/541/541d0f86152ed944f773ce521be461ee.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/blueprint-tycoon"
+  },
+  "Mythical Agent Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Five Nights In The Backrooms": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Mato Anomalies Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Rune Factory 3 Special - Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Zodiac Hentai - Hellish Memory Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "REMATCH - Elite Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Floodland": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/a44/a446c48e4a0ffbb0e2c2624e7c063bae.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/floodland"
+  },
+  "Ghost Keeper": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Aswang Detective: The Case of New York Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "WINTER SADNESS SIMULATOR": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "FLINT - Treasure of Oblivion": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/49f/49f0d68e8ab3839ebd3d6a569a8604d1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/flint-treasure-of-oblivion"
+  },
+  "DAEMON X MACHINA - Complete DLC Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Impulsow Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Ninja Fight": {
+    "genres": [
+      "Educational"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/128/12876cb50532f7539e54a49097455289.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/ninja-fight"
   }
 }
