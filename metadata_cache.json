@@ -26606,5 +26606,677 @@
     "image_url": "https://media.rawg.io/media/games/4c7/4c7fd2f57c9be42040505ad8287f0198.jpg",
     "status": "matched",
     "rawg_url": "https://rawg.io/games/worms-wmd"
+  },
+  "Worms 2": {
+    "genres": [
+      "Fighting",
+      "Strategy"
+    ],
+    "release_year": 1997,
+    "image_url": "https://media.rawg.io/media/screenshots/453/453f4139b7a8ac372e20b7bd3b8f145a_ckjlaAd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/worms-2"
+  },
+  "Dying Light 2 Stay Human": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/73d/73db43df633477d4604c7248292f34b2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dying-light-2"
+  },
+  "Only Straight and Up!": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/46c/46c45171d6c9fe76e44efd50d5441f2e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/only-straight-and-up"
+  },
+  "Ginger Puzzle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Worms Forts: Under Siege": {
+    "genres": [
+      "Fighting",
+      "Strategy"
+    ],
+    "release_year": 2004,
+    "image_url": "https://media.rawg.io/media/screenshots/ffd/ffd0a0900f9b9cc02ffbcb5032adcdad.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/worms-forts-under-siege"
+  },
+  "Tom Clancy's Ghost Recon® Wildlands Season Pass Year 2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Ritual": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b72/b7228a564068e7271a64699cf2304bef.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-ritual-2"
+  },
+  "Dying Light Franchise Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Worms Crazy Golf": {
+    "genres": [
+      "Action",
+      "Arcade",
+      "Casual",
+      "Puzzle",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2011,
+    "image_url": "https://media.rawg.io/media/screenshots/770/77073b0bdeed847fdaad4f58175bc898.jpeg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/worms-crazy-golf"
+  },
+  "Tom Clancy's Ghost Recon® Wildlands Season Pass Year 1": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "10 YEARS ANNIVERSARY BUNDLE": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gunshots in the barren hills": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/08f/08f1d48c2684e2ce3f957452421bee9a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/gunshots-in-the-barren-hills"
+  },
+  "Wonder Boy: The Dragon's Trap": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Platformer"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/c57/c57924c382278ee6c31a82c2e95fba0b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/wonder-boy-the-dragons-trap"
+  },
+  "Tom Clancy's Ghost Recon® Wildlands": {
+    "genres": [
+      "Action",
+      "Massively Multiplayer",
+      "Shooter"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/games/72e/72e0e063c817e90c696b2da3ea78abaa.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tom-clancys-ghost-recon-wildlands-2"
+  },
+  "Battlegrounds : The Pirate King": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/2db/2db8b5b37032b57a22f2101473990642.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/battlegrounds-the-pirate-king"
+  },
+  "Dying Light: The Beast Restored Land": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Wintermoor Tactics Club: Wintermost Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tom Clancy's Ghost Recon® Breakpoint - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Tower Of Babel": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/f6b/f6b89ed7625a1f9df08c09c016c49ad7.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-tower-of-babel"
+  },
+  "Dying Light: The Beast Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Wintermoor Tactics Club: Official Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tom Clancy's Ghost Recon® Breakpoint": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Shooter"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/b0a/b0aa291a4f8e49f389f2785b7f449328.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tom-clancys-ghost-recon-breakpoint"
+  },
+  "Zack 2: Celestine's Map": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/c5e/c5ec3c52a2592dec6705135efdeadffa.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/zack-2-celestines-map"
+  },
+  "Kill The Dead": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Wintermoor Tactics Club": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/609/609c2e97cb7b0a6a713480867ac1b5fc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/wintermoor-tactics-club"
+  },
+  "Tom Clancy's The Division™": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Thief": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/cd4/cd43db60427b533ec4a766a8dec2a79e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-thief-2"
+  },
+  "Pinball FX - Elvira and the Party Monsters": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Wings of Prey: Special Edition": {
+    "genres": [
+      "Simulation"
+    ],
+    "release_year": 2009,
+    "image_url": null,
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/wings-of-prey-special-edition"
+  },
+  "Tom Clancy's The Division Season Pass": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Spyer": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/349/3499ad8ec2e6626993e898eefe62de1d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/spyer"
+  },
+  "Buddy and Friends on Halloween": {
+    "genres": [
+      "Casual"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/9c5/9c586754ad827620edb4e280ab7a626e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/buddy-and-friends-on-halloween"
+  },
+  "Wigmund": {
+    "genres": [],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/fef/fefec305b8a6a6e40347afb9f70d7e06.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/wigmund"
+  },
+  "Theatre of War 2: Kursk 1943": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2009,
+    "image_url": "https://media.rawg.io/media/screenshots/a38/a38d82b744abaf9881f8def8539414da.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/theatre-of-war-2-kursk-1943"
+  },
+  "Rescuer": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Shooter",
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/c73/c73eacd44c7d691b09b3aa0d26a9eba6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rescuer"
+  },
+  "Don't! Fret": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Whispers of a Machine Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Theatre of War": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/screenshots/2b8/2b89858ce6c9eb04c68bbe477caf40f8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/theatre-of-war"
+  },
+  "Pure Farming Deluxe": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hell Let Loose: Vietnam": {
+    "genres": [
+      "Action",
+      "Massively Multiplayer",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/605/605a4b4b2ae2eee26dcf628c86260593.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hell-let-loose-vietnam"
+  },
+  "Whispers of a Machine Blue Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Survivor Squad: Gauntlets": {
+    "genres": [
+      "Action",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/0e5/0e50dad9ed42f4bfcf74cc23aa4b8e7d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/survivor-squad-gauntlets"
+  },
+  "The President": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Disney Dreamlight Valley: Honeyglow Woods": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Whispers of a Machine": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Puzzle"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/a1e/a1e4ac4a6250cd633e760a10de4bde19.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/whispers-of-a-machine"
+  },
+  "Space Cows": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/5be/5be99b3443344ae7e7910ade23c2c500.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/space-cows"
+  },
+  "Obsessive revenge": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/1ca/1ca8a9787a3df393c186e7a7c3a01b93.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/obsessive-revenge"
+  },
+  "theHunter: Call of the Wild™ - Texas Hunting Reserve": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Whispering Willows Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Sniper Ghost Warrior 3 - Season Pass": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/458/458bde10698c0c7672e51ab05c20034c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/sniper-ghost-warrior-3-season-pass"
+  },
+  "Military Attack": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/0ed/0edba9b8a32a6d1fd8076b9b16131d3a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/military-attack"
+  },
+  "Dadi Kingdom": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Whispering Willows - Art Book, Soundtrack, and Wallpaper": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Resident Evil Village": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/6cc/6cc23249972a427f697a3d10eb57a820.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/resident-evil-village"
+  },
+  "Mars Rover Simulator": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Racing",
+      "Simulation"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/417/417f3a0fee418cf73e7ba95c68e11514.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/mars-rover-simulator"
+  },
+  "What Lies in the Multiverse Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Redout: Space Assault": {
+    "genres": [
+      "Arcade",
+      "Indie",
+      "Shooter",
+      "Simulation"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/786/786ff3f6a165e5dfb7257421817a25f2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/redout-space-assault"
+  },
+  "Last Generation: Survival": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/270/2704a2d5aa853d4565b97fc9295cdbda.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/last-generation-survival"
+  },
+  "What Lies in the Multiverse - Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Redout: Enhanced Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Killer": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/d1f/d1f6a4e266c8d243c5ba3b20b4cd7f51.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-killer-2"
+  },
+  "Weird Worlds: Return to Infinite Space": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/screenshots/67e/67ed02eae8de073929c3d0809f60c65b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/weird-worlds-return-to-infinite-space"
+  },
+  "Planet Coaster": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/aea/aea1581227fa10cbc006a6594845a01e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/planet-coaster"
+  },
+  "Hidden One Ghost Town 2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "We Happy Few Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Perimeter": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2004,
+    "image_url": "https://media.rawg.io/media/screenshots/7ef/7ef2cd4d298b227d05eb079cbf9d10f9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/perimeter"
+  },
+  "Hidden One Ghost Town": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "We are alright": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Pegasus Expedition Digital Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Hidden Ghost": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/b7e/b7eb75701c70bbc6b1061d53a4e0208d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-hidden-ghost"
+  },
+  "Warrior Kings: Battles": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2003,
+    "image_url": "https://media.rawg.io/media/screenshots/6af/6afca0ca4f42f905b1da58a16ffe42f4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/warrior-kings-battles"
+  },
+  "Parkan 2": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Simulation"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/screenshots/e19/e19dd3f66e2adb39f4fb4bf96ead2132.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/parkan-2"
+  },
+  "Hidden One Flowers": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Warrior Kings": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2002,
+    "image_url": "https://media.rawg.io/media/screenshots/5eb/5eb9840a2bc1a205790b9546d829a3f5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/warrior-kings"
+  },
+  "ONE PIECE: PIRATE WARRIORS 4": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/7a3/7a3f0042e23365c3bb4d4cf300e92d00.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/one-piece-pirate-warriors-4"
+  },
+  "Hidden Floating City Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/53e/53eba5dd14c1d8cec04c79ef9fc710b5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-floating-city-top-down-3d"
+  },
+  "Warhammer Underworlds - Shadespire Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Never Alone (Kisima Ingitchuna)": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hidden Dungeon Top-Down 3D": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/ce2/ce2da0b0d619e66377291b926946bc5d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-dungeon-top-down-3d"
+  },
+  "Warhammer 40K Bundle": {
+    "genres": [],
+    "release_year": null,
+    "image_url": null,
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/warhammer-40k-bundle"
   }
 }
