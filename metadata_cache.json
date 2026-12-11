@@ -27278,5 +27278,687 @@
     "image_url": null,
     "status": "matched",
     "rawg_url": "https://rawg.io/games/warhammer-40k-bundle"
+  },
+  "The Flame in the Flood": {
+    "genres": [
+      "Action",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/87a/87a29bcc56b6b6082ead1dd5e2510aaa.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-flame-in-the-flood"
+  },
+  "Mordhau": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/a96/a96619e930d6999d15420d061e6870c6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/mordhau"
+  },
+  "Hero Defense": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/183/183281fee332fbb9f74bba8e46c4b442.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hero-defense"
+  },
+  "Skull and Bones Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Warhammer 40,000: Sanctus Reach": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/games/5cc/5ccbf77a49a31d3064bd600965223447.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/warhammer-40000-sanctus-reach"
+  },
+  "Never Alone: Foxtales": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/1f5/1f5eaab473a0b0847a31900075f407d9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/never-alone-foxtales"
+  },
+  "Hell Trigger": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/1c2/1c2f73f86911de2cd8ded9a51a8a93a3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hell-trigger-2"
+  },
+  "Dying Light: The Beast - Action Hero Essentials": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Warhammer 40,000: Dawn of War - Anniversary Edition (Classic)": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Men of War: Assault Squad Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Heads Up! Phones Down Edition!": {
+    "genres": [
+      "Casual"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/3e1/3e1e0d1366cc8a5b51d3e77df189546a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/heads-up-phones-down-edition"
+  },
+  "Dying Light - Hellraid": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/9ca/9ca915944a41c59509552da47b93c2d1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dying-light-hellraid"
+  },
+  "Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Men of War: Assault Squad 2 War Chest Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hacker Man": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/0d7/0d7681045ae11db6217d17e4a6959f6f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hacker-man-2"
+  },
+  "Everreach: Project Eden": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG",
+      "Shooter"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/cb0/cb09bf8badc953cfe2dc0eec06483f0b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/everreach-project-eden"
+  },
+  "Warhammer 40,000 Armageddon: Da Orks": {
+    "genres": [
+      "Board Games",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/b4d/b4da065de910a8f35b05d5779526f7ef.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/warhammer-40000-armageddon-da-orks"
+  },
+  "Men of War: Assault Squad 2 - Ostfront Veteranen": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Fly Fly Dragon!": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/b89/b893efc9c7873c90da42a809a32110a6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/fly-fly-dragon"
+  },
+  "Cyber Avenger": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/e51/e513c6181c7cd4c86786c945f3bb6a1c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cyber-avenger"
+  },
+  "Warhammer 40,000 : Armageddon": {
+    "genres": [
+      "Board Games",
+      "Strategy"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/games/c35/c35a968314150e3832c1ed162d57c63b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/warhammer-40000-armageddon"
+  },
+  "Men of War: Assault Squad 2 Iron Fist": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Faction": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/70a/70ae9debd0337120842750cd6535a23b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-faction"
+  },
+  "Super Meat Boy": {
+    "genres": [
+      "Indie",
+      "Platformer"
+    ],
+    "release_year": 2010,
+    "image_url": "https://media.rawg.io/media/games/e04/e04963f3ac4c4fa83a1dc0b9231e50db.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/super-meat-boy"
+  },
+  "The Walking Dead: The Telltale Definitive Series": {
+    "genres": [
+      "Adventure"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/810/8101cb5bf4db5f85ca1b6fab14cab5ee.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-walking-dead-the-telltale-definitive-series"
+  },
+  "Men of War: Assault Squad 2 Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Explosiver": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/394/3947456ebd68c70712e032bfc8f173e2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/explosiver"
+  },
+  "Trigon: Space Story - Deluxe": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Walking Dead: Season Two": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Men of War: Assault Squad 2 - Complete Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Duke of Alpha Centauri": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/903/903cc206631e1ce58ed30fcb92b0fa58.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/duke-of-alpha-centauri"
+  },
+  "Trigon: Space Story - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Walking Dead: Michonne - A Telltale Miniseries": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Men of War: Assault Squad 2 - Airborne": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Drift Stunt Racing 2019": {
+    "genres": [
+      "Indie",
+      "Racing",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/250/250afed34ef42397c5e1d60c157c38a9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/drift-stunt-racing-2019"
+  },
+  "Firelight Fantasy: Phoenix Crew": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/a63/a633b5b22caf14c175313416bf40d8b0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/firelight-fantasy-phoenix-crew"
+  },
+  "The Walking Dead: 400 Days": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/screenshots/1f3/1f3e7d7421a79617f4a06d365e0f3860.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-walking-dead-400-days"
+  },
+  "Men of War: Assault Squad 2 ": {
+    "genres": [
+      "Action",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/screenshots/f01/f015c52339f91d15ec22c50cc0e53b3a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/men-of-war-assault-squad-2"
+  },
+  "Decks Of Power": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/a2c/a2cb68b4c6f2bf8b58758d0034bb8525.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/decks-of-power"
+  },
+  "Dawn of Anarchy": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b27/b279e73fc514e5511895ff7eac832cb6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dawn-of-anarchy"
+  },
+  "The Walking Dead: The Final Season": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/6c1/6c1eecf30e3c34e79bbf86698b1e6515.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-walking-dead-the-final-season"
+  },
+  "Mafia III: Definitive Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Cyber Prison Management": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/680/680a0e7441ee73eac36b0ee7dab64168.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cyber-prison-management"
+  },
+  "Space Accident VR": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/e79/e7953d58d92f8e2fb7be2429f031f59b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/space-accident-vr"
+  },
+  "The Walking Dead: A New Frontier": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/f0a/f0a65d7d9c4534f8f4897f9d161307ed.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-walking-dead-a-new-frontier"
+  },
+  "Mafia II: Definitive Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Cybercube": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/5ee/5ee4593536fe57030d53ec4bb46dc66f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cybercube"
+  },
+  "Firelight Fantasy: Vengeance": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/0e6/0e6f3fa2e56220b96cf715cb7221082b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/firelight-fantasy-vengeance"
+  },
+  "Waking": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/a31/a31eae78ab551bba31a91547ff1a24b6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/waking"
+  },
+  "Lumberhill": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/b41/b418c97384bc9df9fb7faa6b6b3fe279.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lumberhill"
+  },
+  "Cube Runner 2": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/db9/db9d73a47f5fe8d475c78b311d1cdd6e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cube-runner-2"
+  },
+  "skl survivor": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "688(I) Hunter/Killer": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 1997,
+    "image_url": "https://media.rawg.io/media/screenshots/db4/db4f83b39c7e95e40315604706e85678.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/688i-hunterkiller"
+  },
+  "Konung III: Ties of the Dynasty": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Cube Runner": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lizard Lady vs the Aliens": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Vikings - Wolves of Midgard": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/d96/d968719f37eaba04920ba2cfe2b7813a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/vikings-wolves-of-midgard"
+  },
+  "Konung 2": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2004,
+    "image_url": "https://media.rawg.io/media/screenshots/3b7/3b79f43c4624ad31e31077ce59c26f65.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/konung-2"
+  },
+  "CPU Invaders": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/b75/b75cb678d1573eb8485b4c14ba33455d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cpu-invaders"
+  },
+  "Train Sim World® 7: Linke Rheinstrecke: Mainz - Koblenz": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "8Doors: Arum's Afterlife Adventure": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/e64/e640092f72a5775ac9ee5109f1e67e53.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/8doors-arums-afterlife-adventure"
+  },
+  "Jurassic World Evolution Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Combatant": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/3c9/3c967b4cf9746bae7f8c4e08c96d8369.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/combatant-2"
+  },
+  "Train Sim World® 7: San Bernardino Line: Los Angeles - San Bernardino": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Victor Vran: Motörhead Through The Ages": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Jurassic World Evolution Deluxe Dino Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Car Parkour": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Racing",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/9e3/9e3a973a32f3fe98dcd330d6a9bd7282.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/car-parkour-2"
+  },
+  "Train Sim World® 7: Cardiff City Network: Radur & Coryton - Penarth & Bae Caerdydd": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Victor Vran: Fractured Worlds": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Jurassic World Evolution": {
+    "genres": [
+      "Action",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/ea6/ea6d85ea0239943ff31a86097fb3fbc3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/jurassic-world-evolution-2"
+  },
+  "Bike Offroad Simulator": {
+    "genres": [
+      "Indie",
+      "Racing",
+      "Simulation"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/949/949e0b3fb3ab89766c316a85d1c20c01.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bike-offroad-simulator"
+  },
+  "World of Warships — Emden Mega Resource Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Victoria Complete": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "JoJo's Bizarre Adventure: All-Star Battle R": {
+    "genres": [
+      "Action",
+      "Fighting"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/6f3/6f34131554c961f0ff37ed476e939252.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/jojos-bizarre-adventure-all-star-battle-r"
+  },
+  "Beach Gas Gas": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Racing",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/a77/a776e13116ca21ea2d74f128b3294768.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/beach-gas-gas"
+  },
+  "Riders Republic Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Verne: The Shape of Fantasy": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/84a/84a7f93b18f31c810d95272e93c94288.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/verne-the-shape-of-fantasy"
+  },
+  "IL-2 Sturmovik™: 1946": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "BattleGrounds : War, Tanks And Nukes": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/cbb/cbbf534cbc2d8e40738b9607c2833263.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/battlegrounds-war-tanks-and-nukes"
+  },
+  "Train Sim World® 6: Cardiff City Network: Radur & Coryton - Penarth & Bae Caerdydd": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
