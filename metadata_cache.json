@@ -27960,5 +27960,632 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Along the Edge": {
+    "genres": [
+      "Indie"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/281/281abf325bbf4832e890d705de4fc759.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/along-the-edge"
+  },
+  "Dying Light 2 Stay Human - Reloaded Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Battlegrounds : At Enemy Gates": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/0cc/0ccb037a9bcc0b07a00b2ce6a3df23e5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/battlegrounds-at-enemy-gates"
+  },
+  "Train Sim World® 6: San Bernardino Line: Los Angeles - San Bernardino": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Bendy: Lone Wolf": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/783/78352ee110f4dbb950e5dfffbac3eb05.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bendy-lone-wolf"
+  },
+  "Hook&Loop - The VELKRO Man": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Aswang Detective + Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Train Sim World® 6: Linke Rheinstrecke: Mainz - Koblenz": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Golf With Your Friends": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Sports"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/f5a/f5abab52c4d606551cd5ec3ab709e501.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/golf-with-your-friends"
+  },
+  "Helheim": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/0ba/0ba441d99b3f28fb5811b4eb8db561b9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/helheim"
+  },
+  "Aswang Detective: The Case of New York": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/45e/45e0783235831b9a6ef8f053c706820a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/aswang-detective-the-case-of-new-york"
+  },
+  "Train Sim World® 5: Cardiff City Network: Radur & Coryton - Penarth & Bae Caerdydd Route Add-On": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Golf With Your Friends - Ultimate Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Golf Club Nostalgia": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Aquarelle": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/149/14985d5ea185982ab4eead10328e09a4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/aquarelle"
+  },
+  "Sunday Gold": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/778/7783ce856958cfa21da98f51d8671d09.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/sunday-gold"
+  },
+  "Golf With Your Friends - Starter Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Far Cry New Dawn": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Arcade",
+      "Shooter"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/6d2/6d27cf9c22f2b28cf3ae706464d138f9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/far-cry-new-dawn"
+  },
+  "Agent 01": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/c6f/c6f08fe490f58e885c5c7eb87748c783.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/agent-01"
+  },
+  "Epic Chef": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/b46/b46912034e3c991f6cfd51017a975484.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/epic-chef"
+  },
+  "People Playground": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/34b/34b235847f6ed3e51e72d9be31c709cb.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/people-playground"
+  },
+  "Far Cry® 4": {
+    "genres": [
+      "Shooter"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/games/b39/b396dac1f3e0f538841aa0355dd066d3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/far-cry-4"
+  },
+  "Jester Trump 2: King's Revenge": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Sherlock Purr 2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "X4: Split Vendetta": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Far Cry 3": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2012,
+    "image_url": "https://media.rawg.io/media/games/15c/15c95a4915f88a3e89c821526afe05fc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/far-cry-3"
+  },
+  "THE CASE OF THE LAST SHAWARMA": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Extra Mystery Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Railgrade": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/703/7035e04bfaa575b8afa732b7ab247f51.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/railgrade"
+  },
+  "Desert Law": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2005,
+    "image_url": "https://media.rawg.io/media/screenshots/902/902d0c0abc6b795d44785e9869ff168b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/desert-law"
+  },
+  "Pulse://Void": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Train Sim World® 5: Linke Rheinstrecke: Mainz - Koblenz Route Add-On": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Offworld Trading Company: Jupiter's Forge Expansion Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dawn of Magic 2": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2009,
+    "image_url": "https://media.rawg.io/media/screenshots/307/307cda39c70f0dc3c3e9597ec5fe4251.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dawn-of-magic-2"
+  },
+  "Liminal Heist": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/248/2484dd76811bb103c40f424beb528d8a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/liminal-heist"
+  },
+  "Train Sim World® 5: San Bernardino Line: Los Angeles - San Bernardino Route Add-On": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Offworld Trading Company™": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Crypt of the Necrodancer Original Danny Baranowsky Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Labhorror": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Visual Novel Sisters": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/fab/fab9e9b3f42fc32f0d508e4cc61ce777.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/visual-novel-sisters"
+  },
+  "Monster Jam Steel Titans 2": {
+    "genres": [
+      "Arcade",
+      "Racing",
+      "Sports"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/f3a/f3af4efbee4fb8286f75e7f89ccecbc6.jpeg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/monster-jam-steel-titans-2"
+  },
+  "Brigade E5  New Jagged Union": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2005,
+    "image_url": "https://media.rawg.io/media/screenshots/931/9316997ed2b17b45a1fd7a97b28a561e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/brigade-e5-new-jagged-union"
+  },
+  "JESTER TRUMP": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Terraspace": {
+    "genres": [
+      "Adventure",
+      "Casual"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/43a/43a9171c976d09a0fb534290ba57922f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/terraspace"
+  },
+  "Monster Jam Steel Titans": {
+    "genres": [
+      "Casual",
+      "Racing",
+      "Sports"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/830/83041d33964bbbe68e26a11ec3869040.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/monster-jam-steel-titans"
+  },
+  "Borderzone": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2005,
+    "image_url": "https://media.rawg.io/media/screenshots/094/0944b966ca40296d4e92c27d16d94804.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/borderzone"
+  },
+  "Lumber Tycoon Island": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "World of Warships — Vive la France!": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Chris Sawyer's Locomotion": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2004,
+    "image_url": "https://media.rawg.io/media/screenshots/bab/bab1a41aea4d07e1c636e79596582f7c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/chris-sawyers-locomotion"
+  },
+  "BioShock": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bioshock"
+  },
+  "Red Tanks vs Lizard": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Coma 2B: Catacomb": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/a2f/a2fe03e189468de6b7c0d63a28c7a0ee.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-coma-2b-catacomb"
+  },
+  "Immortal Redneck": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/871/87114f517a29b1e45ac062ddcae8aef0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/immortal-redneck"
+  },
+  "Assault Squad 2: Men of War Origins": {
+    "genres": [
+      "Action",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/bdf/bdf5d4fcb2819f0e6d88f8c68069a3e5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/assault-squad-2-men-of-war-origins"
+  },
+  "Not a bug": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "A Way Out": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Horror Story: Hallowseed": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/026/02691fe95eddb41a3d4d31f3b5c811a5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/horror-story-hallowseed"
+  },
+  "Assassin's Creed Odyssey Season Pass": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Catetris": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Passing By - A Tailwind Journey": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/d5b/d5b4859a6a085128873d4496eee5571c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/passing-by-a-tailwind-journey"
+  },
+  "Golazo! Football League": {
+    "genres": [],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/928/928ced85c44c615afec5fc6f5dc435ac.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/golazo-football-league"
+  },
+  "Assassin's Creed Odyssey - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Frog Adventure": {
+    "genres": [
+      "Platformer"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/854/854583b82a079c85f40178d7118c4575.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/frog-adventure"
+  },
+  "Skull & Bones": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Massively Multiplayer"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/games/097/097a3191f8d9bd75068e89f50f1b021c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/skull-bones"
+  },
+  "Dome Keeper": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/cb5/cb524d6981f187e3558527a7b7a3f7c2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dome-keeper"
+  },
+  "Assassin's Creed Odyssey": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/c6b/c6bd26767c1053fef2b10bb852943559.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/assassins-creed-odyssey"
+  },
+  "The Living Graveyard": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Outward - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "BioShock 2 Remastered": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/7c4/7c448374df84b607f67ce9182a3a3ca7.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/bioshock-2-remastered"
+  },
+  "Aspire: Ina's Tale": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Platformer"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/7a3/7a3f6cfe82eafc4ec013bf9f87adf1dd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/aspire-inas-tale"
+  },
+  "Push It!": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Soroboreans": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dungeons & Dragons: Enhanced Classics Bundle": {
+    "genres": [],
+    "release_year": 2026,
+    "image_url": "https://media.rawg.io/media/screenshots/9a7/9a752723cb762f731678959879f576f5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dungeons-dragons-enhanced-classics-bundle"
+  },
+  "Ascension to the Throne": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2007,
+    "image_url": "https://media.rawg.io/media/screenshots/6fe/6fe5c9ac8424a28d69d22b8606f96b48.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/ascension-to-the-throne"
+  },
+  "Definitely Not a Cult": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "STAR WARS™: Squadrons": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lords of Exile": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/cba/cba209af9ceed668fe132ed9aedcac5d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lords-of-exile"
+  },
+  "Arise: A Simple Story": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Platformer"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/f1a/f1ab53ba75dd2077d861d4e56efb0b29.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/arise-3"
+  },
+  "DreamRace": {
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2026,
+    "image_url": "https://media.rawg.io/media/screenshots/e75/e751b409ecd6f5ab2e64d0a4f50081f8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dreamrace"
+  },
+  "Vampire: The Masquerade - Shadows of New York Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
