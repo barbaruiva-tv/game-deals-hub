@@ -28587,5 +28587,697 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Vampire: The Masquerade - Coteries of New York Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Arboria": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/87f/87f65881be2227d5bf30245b510b789d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/arboria-2"
+  },
+  "NEUROSLOP": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Space Accident: Complete Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Two Point Hospital": {
+    "genres": [
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/2b9/2b90a0b4cafe05eefaa2698d6613dc7f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/two-point-hospital"
+  },
+  "A.I.M. 2 Clan Wars": {
+    "genres": [
+      "Action",
+      "RPG",
+      "Simulation"
+    ],
+    "release_year": 2006,
+    "image_url": "https://media.rawg.io/media/screenshots/af3/af30874ae76d8789c1ae50da6c367dfe.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/aim2-clan-wars"
+  },
+  "Neon Sunset": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/fe5/fe5f94e5f2cccbac0f5beec53456181a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/neon-sunset"
+  },
+  "The Fabled Woods": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/140/1409f72842ccf0970afc0fe053499d70.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-fabled-woods"
+  },
+  "System Shock: Enhanced Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "RPG Stories": {
+    "genres": [
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/c34/c34300bf55db293e7fe59dbf36469741.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/rpg-stories"
+  },
+  "Organic Evolution": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Narita Boy": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fighting",
+      "Indie"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/ba3/ba3dbf9a5a71913582052d7e12775aea.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/narita-boy"
+  },
+  "Stygian: Reign of the Old Ones": {
+    "genres": [
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/3f8/3f84564e93bea37d56f14f62db256bbb.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/stygian-reign-of-the-old-ones"
+  },
+  "Graveyard Keeper": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/066/066eb1b7a3f332b8089645fbf8c3ebdc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/graveyard-keeper"
+  },
+  "Veteran Racer": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Secret Government": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/cc4/cc4098ac4d75831b08017eb42e8a4de5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/secret-government"
+  },
+  "Star Renegades": {
+    "genres": [
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/8b9/8b9c58c31af7700e474bab5de33b0b82.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/star-renegades"
+  },
+  "Phoenix Wright: Ace Attorney Trilogy": {
+    "genres": [
+      "Adventure",
+      "Simulation"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/games/3e5/3e55a40ff233aacf63f96ea80fcc7234.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/ace-attorney-phoenix-wright-trilogy-hd"
+  },
+  "Need for spirit: Drive": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "World of Warships — Starter Pack: Dreadnought": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Spirit of the Island - Adventureland": {
+    "genres": [],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/fdd/fddf72ba9312534ee0b6f8f2ade1fe45.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/spirit-of-the-island-adventureland"
+  },
+  "This War of Mine - The Little Ones": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/711/711a4f90f16e2a07c5e731922ea27ca8.jpeg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/this-war-of-mine-the-little-ones"
+  },
+  "The Mythical City 3": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b72/b722bcaaffb5228e45a2c64eddc7edee.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-mythical-city-3"
+  },
+  "Yoku's Island Express": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Souldiers - Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Super Inefficient Golf": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Sports"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/1e1/1e1815e5e446bca93f1f09e1b9ff16e2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/super-inefficient-golf"
+  },
+  "Wild Russia": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/54b/54b35d747b3b6950d6a51b7fcfd2552a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/wild-russia"
+  },
+  "Warhammer Age of Sigmar: Storm Ground": {
+    "genres": [
+      "Strategy"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/e25/e25ef49358358c918121180e539aa01a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/warhammer-age-of-sigmar-storm-ground"
+  },
+  "Soldiers: Heroes of World War II - Enhanced Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "SENRAN KAGURA Burst Re:Newal - Tailor-Made Limited Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Survive Isolation": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/51d/51d1f2f661fbc05bd77d0cb7b1fd8c97.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/survive-isolation"
+  },
+  "Aeon Must Die!": {
+    "genres": [
+      "Action",
+      "Fighting",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/c83/c83764261045d620919e6a05b822efa3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/aeon-must-die"
+  },
+  "SENRAN KAGURA Peach Beach Splash - Sexy Soaker Limited Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Storekeeper Revenge": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/30a/30a3a7bf3e72a831954485a3abbfd372.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/storekeeper-revenge"
+  },
+  "DOLLHOUSE": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/f38/f38155be62c44871fe81f0c5851dcd97.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dollhouse"
+  },
+  "SeaOrama: World of Shipping": {
+    "genres": [
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/73f/73f7cad537f854f75e281b1649baba00.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/seaorama-world-of-shipping"
+  },
+  "Cooking Simulator": {
+    "genres": [
+      "Casual",
+      "Simulation"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/a85/a85692b735a17d9b5996ac393924b5a9.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cooking-simulator"
+  },
+  "SpearFrog": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/ba6/ba6c37e23fab3d08db0b4cefe6d61b3d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/spearfrog"
+  },
+  "Moving Out": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/726/7263e11b6bfb15abe35dcfa3b26147f5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/moving-out-2"
+  },
+  "Men of War": {
+    "genres": [
+      "Action",
+      "Strategy"
+    ],
+    "release_year": 2009,
+    "image_url": "https://media.rawg.io/media/screenshots/89d/89dbfc6a4391eb4ea1861e309ed529c4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/men-of-war"
+  },
+  "LOUD: My Road to Fame": {
+    "genres": [
+      "Action",
+      "Casual"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/322/322808c6932279bc7a4a6c60fca3fc80.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/loud-my-road-to-fame"
+  },
+  "Russian Reality": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/cab/cab173d6874b0c6f119044f817d1b28d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/russian-reality"
+  },
+  "Hercule Poirot - The First Cases": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lovecraft's Untold Stories 2": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/f5b/f5b1ce4298bedffa2decf2dcd0d67364.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lovecrafts-untold-stories-2-2"
+  },
+  "Tom Clancy's The Division 2": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG",
+      "Shooter"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/0e5/0e5e869f2e8f496b3f09e00187ea94fc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/division-2"
+  },
+  "Ritual: Crown of Horns": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Defunct": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Racing"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/bc3/bc3056f584dc81d853ba7d718e18f18d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/defunct"
+  },
+  "Letters - Collector's Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tails of Iron 2: Whiskers of Winter Deluxe Upgrade": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Pure Farming": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Textorcist: Amen Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Letters - Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Monster Hunter Rise + Sunbreak Deluxe": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Psebay": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Racing",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/screenshots/99a/99aff214a3bada0d3a999b6503a632b5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/psebay"
+  },
+  "World of Warships — Way of the Warrior": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lempo": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/99e/99e364c1131f68ce410f886f90cd4a58.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lempo"
+  },
+  "RESIDENT EVIL 7 biohazard - Banned Footage Vol.2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Picklock": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/7c6/7c6c9559e222e37e6f091db1895a4da5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/picklock"
+  },
+  "World of Warships - American Freedom": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "King's Table - The Legend of Ragnarok": {
+    "genres": [
+      "Board Games",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 1993,
+    "image_url": "https://media.rawg.io/media/screenshots/cbb/cbb8c4dc92ec61075e6aafbe83c99392.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kings-table-the-legend-of-ragnarok-2"
+  },
+  "RESIDENT EVIL 7 biohazard - Banned Footage Vol.1": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Padre": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/828/82804fd22f8cf9584a16f6813bf28082.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-padre"
+  },
+  "Trigon: Space Story": {
+    "genres": [
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/e4e/e4e007ecebaba570becd9aab9a16fd9b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/trigon-space-story"
+  },
+  "Indivisible": {
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/6a8/6a806af1aa50b35b7f2ad08e7e7e180e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/indivisible"
+  },
+  "Beyond Galaxyland": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/924/924e65f481f76a2266c63b381e7df0a3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/beyond-galaxyland"
+  },
+  "Magic War": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/e40/e402902b019ba021a1896096697e66ca.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/magic-war-2"
+  },
+  "Dog Duty": {
+    "genres": [
+      "Action",
+      "Indie",
+      "Shooter",
+      "Strategy"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/ad3/ad34cb5d25c4ff262161c72e9efc5cef.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dog-duty"
+  },
+  "1942: The Pacific Air War": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 1993,
+    "image_url": "https://media.rawg.io/media/screenshots/3ab/3ab66718c74476322e1f8587caa05026.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/1942-the-pacific-air-war"
+  },
+  "Chains of Fury": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/b1b/b1b79b7cdadabb5452f09deed47c17e2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/chains-of-fury"
+  },
+  "House Flipper VR": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/bec/bec6b3650ba3033f965dd793a49502b5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/house-flipper-vr"
+  },
+  "BioShock 2: Legacy Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Chef - A Restaurant Tycoon Game": {
+    "genres": [
+      "Simulation"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/b41/b41beb41e837eaff0618aacb79c78176.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/chef-a-restaurant-tycoon-game"
+  },
+  "Lords and Villeins: The Great Houses": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Go Kart Survival": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Racing"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/d34/d3470bddf29cb0805a74e4a67fd8812a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/go-kart-survival"
+  },
+  "Saints Row": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Shooter"
+    ],
+    "release_year": 2006,
+    "image_url": "https://media.rawg.io/media/games/624/6241f3e7fefc1948c4b5cf038f0ecf6c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/saints-row"
+  },
+  "Chasm": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Platformer",
+      "RPG"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/440/44033fc85538bdc53498d10cca25079d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/chasm"
+  },
+  "Men of War II Digital Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "GamesBraz Stories Collection": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Destiny 2: Shadowkeep Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hiveswap Friendsim Complete": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
