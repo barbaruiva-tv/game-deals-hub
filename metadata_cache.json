@@ -29279,5 +29279,619 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Hidden & Dangerous 2: Courage Under Fire": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2003,
+    "image_url": "https://media.rawg.io/media/screenshots/b18/b1807f1c2a081824b0df64001bbe7ccc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hidden-dangerous-2-courage-under-fire"
+  },
+  "Resident Evil: Revelations 2 Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Street Outlaws 2: Winner Takes All": {
+    "genres": [
+      "Racing"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/bd0/bd0a338a9ddc307e37f3eceb54090474.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/street-outlaws-2-winner-takes-all"
+  },
+  "Destiny 2: Beyond Light": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Shooter"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/games/905/90523047459131b5f5b75085009cbae6.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/destiny-2-beyond-light"
+  },
+  "Hexplore": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 1997,
+    "image_url": "https://media.rawg.io/media/screenshots/167/167ccfb3d5300c9edc5ce99a9f0181a3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hexplore"
+  },
+  "Mega Man Legacy Collection 2": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Street Outlaws 2: Winner Takes All Digital Deluxe": {
+    "genres": [],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/screenshots/8e7/8e7fc7f9e9adc783ee50eca5dbcb9b31.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/street-outlaws-2-winner-takes-all-digital-deluxe"
+  },
+  "Destiny 2: Bungie 30th Anniversary Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hero of the Kingdom III": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Men of War II Official Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Flipping Death": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/5b6/5b65d8df68e2cdc6d19950e192b6a5f8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/flipping-death"
+  },
+  "Saints Row Expansion Pass": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hero of the Kingdom II": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Men of War II - Frontline Hero Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "DOLPHIN HUSTLE": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Sports"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/0c0/0c08216ad8a295f2862451f0f18b0495.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dolphin-hustle"
+  },
+  "Charon's Staircase": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/aa3/aa3ee1e5b75bf6bf0bb9f69239590875.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/charons-staircase"
+  },
+  "Hero of the Kingdom": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2012,
+    "image_url": "https://media.rawg.io/media/screenshots/f38/f385453daa49d9b945f5e6d28b491771.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hero-of-the-kingdom"
+  },
+  "Men of War II Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "CowboysShowdown": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/f78/f78cd8fc083dba6a8eca6d5cc886d905.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/cowboysshowdown"
+  },
+  "Marvel's Midnight Suns Digital+ Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Head Over Heels": {
+    "genres": [],
+    "release_year": 1987,
+    "image_url": "https://media.rawg.io/media/screenshots/a38/a381b0a72322ceec4057bf1578f3cd6c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/head-over-heels"
+  },
+  "Men of War II": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "CandySweet": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Sports"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/435/435dceddd95058a16fbe763267400293.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/candysweet"
+  },
+  "Need for Speed™ Unbound": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "GreedFall - Gold Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Resident Evil 6 Complete": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "BeachRun": {
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Racing",
+      "Sports"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/screenshots/22f/22f8861eac2b36961aee444e3cd82e83.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/beachrun"
+  },
+  "Marvel's Midnight Suns Legendary Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "GRAVEN - Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "World of Contraptions": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": null,
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/world-of-contraptions"
+  },
+  "Assault Suit Leynos": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2015,
+    "image_url": "https://media.rawg.io/media/screenshots/0ca/0ca80fd27f80dcf0efbedb5fbf7016f7.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/assault-suit-leynos"
+  },
+  "Dead Space (2023)": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "GONNER2": {
+    "genres": [
+      "Action",
+      "Arcade",
+      "Indie",
+      "Platformer"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/3ca/3caf40fed62bbb59cb5ddcf276ccb01a.jpeg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/gonner2"
+  },
+  "We Love Katamari REROLL+ Royal Reverie": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/aa2/aa21b9329ee5b0760e7f59ef0ffc70c5.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/we-love-katamari-reroll-royal-reverie"
+  },
+  "Match: Isekai Journey": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "WILD HEARTS™": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Gibbous - A Cthulhu Adventure Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Watch_Dogs": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Stopping Move": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Seven Doors": {
+    "genres": [
+      "Adventure",
+      "Indie",
+      "Puzzle"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/1dd/1ddf62f1b08c055372bfb77fd84131a8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/seven-doors"
+  },
+  "Gauntlet™ Slayer Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Warhammer 40,000: Darktide - Imperial Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Emoji Wars": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Destiny 2: Lightfall": {
+    "genres": [
+      "Massively Multiplayer"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/games/cda/cda2c0fc225aaa8c7974f6a010dfb7db.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/destiny-2-lightfall"
+  },
+  "The Forgotten City": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/6e9/6e9136f09bb9daaaed5a0e6d508028b4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/forgotten-city"
+  },
+  "Warhammer 40,000: Darktide": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Racing",
+      "Shooter"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/63e/63ee51f2fc8c78ff3a4fa8f60d5898b4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/warhammer-40000-darktide"
+  },
+  "Wasteland with Robots": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Train Sim World® 3: Linke Rheinstrecke: Mainz - Koblenz Route": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Foretales Artbook": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Umbrella Corps™ Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "VILOVEJETS": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "EA SPORTS™ PGA TOUR™": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Fireball Wizard": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/85c/85ceed70eb14e0d88b75733d4fafff79.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/fireball-wizard"
+  },
+  "Umbrella Corps™": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "PipeFlow": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Dead Island 2": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/games/9cd/9cd22ae5aebd922f96f2bc50efab83df.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/dead-island-2"
+  },
+  "Fields of Glory": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 1993,
+    "image_url": "https://media.rawg.io/media/screenshots/afc/afc7253635e17920d9f91c19063b4e40.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/fields-of-glory"
+  },
+  "Tom Clancy's Splinter Cell Chaos Theory®": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2005,
+    "image_url": "https://media.rawg.io/media/games/83b/83b59a9d512bec8bc8bda6b539b215b2.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/splinter-cell-chaos-theory"
+  },
+  "The Inseparables": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Charon's Staircase - Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Fast Break": {
+    "genres": [],
+    "release_year": 1988,
+    "image_url": "https://media.rawg.io/media/screenshots/f06/f06c88cd43636367fabee4774234a84b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/fast-break"
+  },
+  "Tom Clancy's Splinter Cell Double Agent": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2006,
+    "image_url": "https://media.rawg.io/media/games/33d/33d72d63a624f17431d39922359c7bf8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tcs-sc-double-agent"
+  },
+  "Restart Mode": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Bob A thousand lives - Enhanced Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Faces of War": {
+    "genres": [
+      "Action",
+      "Strategy"
+    ],
+    "release_year": 2006,
+    "image_url": "https://media.rawg.io/media/screenshots/c14/c14a2db2f26ded93da60a00239c99f19.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/faces-of-war"
+  },
+  "Tom Clancy's Splinter Cell Blacklist": {
+    "genres": [
+      "Action"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/games/de9/de93cd3e51d2c57e33bbf7dade34f25a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tom-clancys-splinter-cell-blacklist"
+  },
+  "Go-Kart Racing 3": {
+    "genres": [
+      "Casual",
+      "Racing",
+      "Sports"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/172/172c207079813e2eed6ba0f48dab8811.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/go-kart-racing-3"
+  },
+  "Remnant II - Ultimate Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Evoland Legendary Edition": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Arcade",
+      "Casual",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/games/7d6/7d6d8bbcdec1a1ad14cd6bbca325a8c0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/evoland-legendary-edition"
+  },
+  "Tom Clancy's Splinter Cell": {
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "release_year": 2002,
+    "image_url": "https://media.rawg.io/media/games/104/104e82a52297cc7ddd3b05b7e68be04f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/splinter-cell"
+  },
+  "Survalker": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/244/2445004f96d4fd31365d427a302b5401.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/survalker"
+  },
+  "Remnant II - Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Evoland": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/games/794/794f2a2496488b512858b3cab9072281.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/evoland"
+  },
+  "Tom Clancy's Rainbow Six Vegas 2": {
+    "genres": [
+      "Action",
+      "Shooter",
+      "Strategy"
+    ],
+    "release_year": 2008,
+    "image_url": "https://media.rawg.io/media/games/456/45634240037b12def32e2a603a08e0d0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tom-clancys-rainbow-six-vegas-2-2"
+  },
+  "Zombie Outbreak 1943": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/b06/b063421fc3d9d41c42aaf56ca6a12a6a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/zombie-outbreak-1943"
+  },
+  "Remnant II": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Dungeon Of Naheulbeuk - Back To The Futon": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Tom Clancy's Rainbow Six Vegas": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "release_year": 2006,
+    "image_url": "https://media.rawg.io/media/games/4d3/4d36d90fd20f0c0e7e66a99fd624b03a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/tom-clancys-rainbowsix-vegas"
+  },
+  "Gold Defence": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/7ea/7ead4a7d00e33a94782b2293985536c4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/gold-defence"
+  },
+  "Immortals of Aveum™": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
