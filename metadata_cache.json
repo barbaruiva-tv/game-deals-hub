@@ -30550,5 +30550,633 @@
     "genres": [],
     "release_year": null,
     "status": "unmatched"
+  },
+  "Baldur's Gate: The Classic Saga Bundle": {
+    "genres": [],
+    "release_year": 2026,
+    "image_url": "https://media.rawg.io/media/screenshots/043/043ed94f47a22249733c84525575ce89.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/baldurs-gate-the-classic-saga-bundle"
+  },
+  "ONE PIECE ODYSSEY": {
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/games/cf8/cf8f731368240a2048b9f153b835f529.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/one-piece-odyssey"
+  },
+  "Fishing Star World Tour": {
+    "genres": [],
+    "release_year": 2019,
+    "image_url": null,
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/fishing-star-world-tour"
+  },
+  "Nobody Wants to Die and Soundtrack Bundle": {
+    "genres": [],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/77a/77aad7bb079420cbc3a883e52e52c6fc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/nobody-wants-to-die-and-soundtrack-bundle"
+  },
+  "Black Mirror Franchise": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Ninja Tycoon": {
+    "genres": [
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/screenshots/cef/cefd1148d4bce9af181f3985b98ba5d8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/ninja-tycoon"
+  },
+  "Pet Lands World Crafter": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Train Sim World® 6: Brighton Main Line: London Victoria - Brighton": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Romancing Saga 3™": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "MY HERO ONES JUSTICE": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Pet Lands": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/1a0/1a09281ed23eb47cbdb6a991dc7c3b14.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/pet-lands"
+  },
+  "For Honor": {
+    "genres": [
+      "Action",
+      "Massively Multiplayer"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/games/4e0/4e0e7b6d6906a131307c94266e5c9a1c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/for-honor"
+  },
+  "Transient": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/61f/61f26d43fb0dbf71fa1df1254e6503e4.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/transient-2"
+  },
+  "Morkredd": {
+    "genres": [
+      "Indie"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/84e/84ec995165fd1c9381a0b04dd17de6d0.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/morkredd"
+  },
+  "World Crafter TD": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/f3b/f3bb13903241e45392709ba84d33d03a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/world-crafter-td"
+  },
+  "Road Redemption": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Racing",
+      "Simulation"
+    ],
+    "release_year": 2014,
+    "image_url": "https://media.rawg.io/media/games/e56/e56d73997fa600cea36a31ad34e58193.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/road-redemption"
+  },
+  "Stars in Shadow": {
+    "genres": [
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/4ee/4ee5e03aad76be9edb76ea85b1476b6f.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/stars-in-shadow"
+  },
+  "Mega Man Battle Network Legacy Collection (Vol.1 + Vol.2)": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "American Election Simulator": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/aea/aea8ca5aa92bc6543169a2107f5255b1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/american-election-simulator"
+  },
+  "Airplane Racing Championship": {
+    "genres": [
+      "Adventure",
+      "Racing",
+      "Simulation"
+    ],
+    "release_year": 2025,
+    "image_url": "https://media.rawg.io/media/screenshots/ad7/ad76abf0379d351f70dfa1026a1bb41b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/airplane-racing-championship"
+  },
+  "The Sojourn - Upgrade to Digital Deluxe": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lords and Villeins Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Thyria": {
+    "genres": [
+      "Indie",
+      "RPG"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/850/85071940f7ffc7ac77ebdf4dce6ff3d8.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/thyria"
+  },
+  "The Coma: Triple Threat Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Sojourn Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lords & Villeins": {
+    "genres": [
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/cb1/cb1138f696549db6e7735d71eb4b79cd.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/lords-villeins-2"
+  },
+  "Work Your Way Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Train Sim World® 5: Brighton Main Line: London Victoria - Brighton Route Add-On": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Sojourn Gold Bundle": {
+    "genres": [],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/5f7/5f736159134e6ae42164e5a02be82286.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-sojourn-gold-bundle"
+  },
+  "Kingdom Come: Deliverance - The Amorous Adventures of Bold Sir Hans Capon": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/97c/97c5b649957997f508b29c9c852c8c40.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/kingdom-come-deliverance-the-amorous-adventures-of"
+  },
+  "Woodle Tree 2: Deluxe+": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Super Crazy Rhythm Castle": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/e9d/e9d1b255e19fe4181ca1460b4c589b33.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/super-crazy-rhythm-castle"
+  },
+  "The Sojourn Digital Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Jurassic World Evolution 2: Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Toy Tinker Simulator": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/b2f/b2f3cdb1f82cca2fdb0e1229b88562b3.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/toy-tinker-simulator"
+  },
+  "Quiztopia : The Ultimate Trivia": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/3ea/3ea733d2dd4d5eb59bbf9391f10fccae.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/quiztopia-the-ultimate-trivia"
+  },
+  "The Sojourn": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/b6d/b6d4f4f6436e610076f42c39d1c93d23.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-sojourn"
+  },
+  "Jurassic World Evolution 2": {
+    "genres": [
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2021,
+    "image_url": "https://media.rawg.io/media/games/647/64797fe9358aa3c7ddc4ff36f89e4382.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/jurassic-world-evolution-2-2"
+  },
+  "Toys, Toys, Toys": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Unravel Two": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Platformer",
+      "Puzzle"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/3e3/3e355e1b8a5ee47f4c76e28e3055236d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/unravel-two"
+  },
+  "Shooter Dual Pack - Necromunda: Hired Gun + Space Hulk: Deathwing - Enhanced Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Jujutsu Kaisen Cursed Clash": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Smart Factory Tycoon": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/95e/95ed7f9c27203e0ebebf34462324c211.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/smart-factory-tycoon"
+  },
+  "Unravel": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Arcade",
+      "Platformer",
+      "Puzzle"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/games/cfe/cfe114c081281960bd79ace5209c0a4a.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/unravel"
+  },
+  "Oriental Empires": {
+    "genres": [
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "release_year": 2016,
+    "image_url": "https://media.rawg.io/media/screenshots/750/7500ed130988da631388f313c6c922ce.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/oriental-empires"
+  },
+  "IL-2 Sturmovik - Dover Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "LaserPoint": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/238/2380649324728b9402edb72036cb996e.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/laserpoint"
+  },
+  "The Smurfs - Village Party": {
+    "genres": [
+      "Adventure",
+      "Casual"
+    ],
+    "release_year": 2024,
+    "image_url": "https://media.rawg.io/media/screenshots/fb5/fb591ea9f74b126450647a38dc768b42.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/the-smurfs-village-party"
+  },
+  "Into the Stars": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "IL-2 Sturmovik: Desert Wings - Tobruk": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Handyman Pack - Timberman VR World Premiere bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Stories - Season Pass": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Conarium": {
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/d9d/d9d1cc993172d6bd8d67d320340a135b.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/conarium"
+  },
+  "IL-2 Sturmovik: Cliffs of Dover Blitz Edition": {
+    "genres": [
+      "Simulation"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/games/0f1/0f1bf70719a8573feebf8c7348368958.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/il-2-sturmovik-cliffs-of-dover-blitz-edition"
+  },
+  "Tower of Time x Suicide Guy": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Steep X": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Destroy All Humans! Franchise Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Hyper Knights": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/791/791e48e4c98b2880086c7b002e035c7d.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/hyper-knights"
+  },
+  "House Flipper Welcome Home Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "STEEP Rocket Wings": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Pathfinder: Kingmaker - Imperial Edition Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Graveyard Keeper - Stranger Sins": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Train Station Renovation": {
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2020,
+    "image_url": "https://media.rawg.io/media/screenshots/36d/36d6d855e88b6afce42699b1dc41ce42.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/train-station-renovation"
+  },
+  "Steep 90s": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Brewpub Simulator": {
+    "genres": [
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2023,
+    "image_url": "https://media.rawg.io/media/screenshots/56f/56f5b2e78fcb5c6f9e66eb8013ea28dc.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/brewpub-simulator"
+  },
+  "Graveyard Keeper - Game Of Crone": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Top Burger": {
+    "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "release_year": 2019,
+    "image_url": "https://media.rawg.io/media/screenshots/9d3/9d35059aa79365f36cef6772f468ec2c.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/top-burger"
+  },
+  "South Park: The Fractured But Whole Season Pass": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "The Guild Franchise Pack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Flashback (2013)": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Platformer",
+      "RPG",
+      "Strategy"
+    ],
+    "release_year": 2013,
+    "image_url": "https://media.rawg.io/media/games/0ea/0ea86d90ac2e5591b31c516c2dc72e07.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/flashback"
+  },
+  "Time To Stop Time": {
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_year": null,
+    "image_url": "https://media.rawg.io/media/screenshots/9af/9afd56415b16225d20f477e7e4f35156.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/time-to-stop-time"
+  },
+  "Assassin's Creed Origins - The Hidden Ones": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_year": 2018,
+    "image_url": "https://media.rawg.io/media/games/10f/10ff47ddc11eab13260c65144447ea60.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/assassins-creed-origins-the-hidden-ones"
+  },
+  "Fallout Franchise Bundle": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "FAR: Changing Tides Deluxe Edition": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Take the Cake": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2017,
+    "image_url": "https://media.rawg.io/media/screenshots/fff/fff85163f5bb0ced0a02fe8d8afe1522.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/take-the-cake"
+  },
+  "The Curse of the Pharaohs": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Romancing SaGa 2": {
+    "genres": [
+      "RPG"
+    ],
+    "release_year": 1993,
+    "image_url": "https://media.rawg.io/media/games/d88/d880f52dd5cab7e7da33b69f3d2837a1.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/romancing-saga-2-2017"
+  },
+  "FAR: Changing Tides": {
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_year": 2022,
+    "image_url": "https://media.rawg.io/media/games/d70/d70084559f41e7a7d4b1cc441c163763.jpg",
+    "status": "matched",
+    "rawg_url": "https://rawg.io/games/far-changing-tides"
+  },
+  "Psebay + Soundtrack": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
+  },
+  "Lost On Mars": {
+    "genres": [],
+    "release_year": null,
+    "status": "unmatched"
   }
 }
